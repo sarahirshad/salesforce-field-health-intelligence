@@ -1,0 +1,10 @@
+decay_windows:
+  text: 365
+  textarea: 90
+  picklist: 365
+  boolean: 60
+  date: 365
+  datetime: 180
+  lookup: 180
+  number: 120
+default_decay_days: 90

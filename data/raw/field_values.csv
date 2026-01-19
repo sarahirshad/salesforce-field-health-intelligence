@@ -1,0 +1,552 @@
+object_name,field_name,record_id,field_value,last_modified_date
+Account,Name,001gK00000Up9chQAB,Edge Communications,2025-12-02T11:00:04.000+0000
+Account,Industry,001gK00000Up9chQAB,Electronics,2025-12-02T11:00:04.000+0000
+Account,Phone,001gK00000Up9chQAB,(512) 757-6000,2025-12-02T11:00:04.000+0000
+Account,Website,001gK00000Up9chQAB,http://edgecomm.com,2025-12-02T11:00:04.000+0000
+Account,Type,001gK00000Up9chQAB,Customer - Direct,2025-12-02T11:00:04.000+0000
+Account,ParentId,001gK00000Up9chQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingStreet,001gK00000Up9chQAB,"312 Constitution Place
+Austin, TX 78767
+USA",2025-12-02T11:00:04.000+0000
+Account,BillingCity,001gK00000Up9chQAB,Austin,2025-12-02T11:00:04.000+0000
+Account,BillingState,001gK00000Up9chQAB,TX,2025-12-02T11:00:04.000+0000
+Account,BillingPostalCode,001gK00000Up9chQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingCountry,001gK00000Up9chQAB,United States,2025-12-02T11:00:04.000+0000
+Account,BillingStateCode,001gK00000Up9chQAB,TX,2025-12-02T11:00:04.000+0000
+Account,BillingCountryCode,001gK00000Up9chQAB,US,2025-12-02T11:00:04.000+0000
+Account,BillingLatitude,001gK00000Up9chQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingLongitude,001gK00000Up9chQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingGeocodeAccuracy,001gK00000Up9chQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingAddress,001gK00000Up9chQAB,"OrderedDict([('city', 'Austin'), ('country', 'United States'), ('countryCode', 'US'), ('geocodeAccuracy', None), ('latitude', None), ('longitude', None), ('postalCode', None), ('state', 'TX'), ('stateCode', 'TX'), ('street', '312 Constitution Place\nAustin, TX 78767\nUSA')])",2025-12-02T11:00:04.000+0000
+Account,ShippingStreet,001gK00000Up9chQAB,"312 Constitution Place
+Austin, TX 78767
+USA",2025-12-02T11:00:04.000+0000
+Account,ShippingCity,001gK00000Up9chQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingState,001gK00000Up9chQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingPostalCode,001gK00000Up9chQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingCountry,001gK00000Up9chQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingStateCode,001gK00000Up9chQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingCountryCode,001gK00000Up9chQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingLatitude,001gK00000Up9chQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingLongitude,001gK00000Up9chQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingGeocodeAccuracy,001gK00000Up9chQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingAddress,001gK00000Up9chQAB,"OrderedDict([('city', None), ('country', None), ('countryCode', None), ('geocodeAccuracy', None), ('latitude', None), ('longitude', None), ('postalCode', None), ('state', None), ('stateCode', None), ('street', '312 Constitution Place\nAustin, TX 78767\nUSA')])",2025-12-02T11:00:04.000+0000
+Account,Fax,001gK00000Up9chQAB,(512) 757-9000,2025-12-02T11:00:04.000+0000
+Account,AccountNumber,001gK00000Up9chQAB,CD451796,2025-12-02T11:00:04.000+0000
+Account,Name,001gK00000Up9ciQAB,Burlington Textiles Corp of America,2025-12-02T11:00:04.000+0000
+Account,Industry,001gK00000Up9ciQAB,Apparel,2025-12-02T11:00:04.000+0000
+Account,Phone,001gK00000Up9ciQAB,(336) 222-7000,2025-12-02T11:00:04.000+0000
+Account,Website,001gK00000Up9ciQAB,www.burlington.com,2025-12-02T11:00:04.000+0000
+Account,Type,001gK00000Up9ciQAB,Customer - Direct,2025-12-02T11:00:04.000+0000
+Account,ParentId,001gK00000Up9ciQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingStreet,001gK00000Up9ciQAB,525 S. Lexington Ave,2025-12-02T11:00:04.000+0000
+Account,BillingCity,001gK00000Up9ciQAB,Burlington,2025-12-02T11:00:04.000+0000
+Account,BillingState,001gK00000Up9ciQAB,NC,2025-12-02T11:00:04.000+0000
+Account,BillingPostalCode,001gK00000Up9ciQAB,27215,2025-12-02T11:00:04.000+0000
+Account,BillingCountry,001gK00000Up9ciQAB,USA,2025-12-02T11:00:04.000+0000
+Account,BillingStateCode,001gK00000Up9ciQAB,NC,2025-12-02T11:00:04.000+0000
+Account,BillingCountryCode,001gK00000Up9ciQAB,US,2025-12-02T11:00:04.000+0000
+Account,BillingLatitude,001gK00000Up9ciQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingLongitude,001gK00000Up9ciQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingGeocodeAccuracy,001gK00000Up9ciQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingAddress,001gK00000Up9ciQAB,"OrderedDict([('city', 'Burlington'), ('country', 'USA'), ('countryCode', 'US'), ('geocodeAccuracy', None), ('latitude', None), ('longitude', None), ('postalCode', '27215'), ('state', 'NC'), ('stateCode', 'NC'), ('street', '525 S. Lexington Ave')])",2025-12-02T11:00:04.000+0000
+Account,ShippingStreet,001gK00000Up9ciQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingCity,001gK00000Up9ciQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingState,001gK00000Up9ciQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingPostalCode,001gK00000Up9ciQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingCountry,001gK00000Up9ciQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingStateCode,001gK00000Up9ciQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingCountryCode,001gK00000Up9ciQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingLatitude,001gK00000Up9ciQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingLongitude,001gK00000Up9ciQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingGeocodeAccuracy,001gK00000Up9ciQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingAddress,001gK00000Up9ciQAB,,2025-12-02T11:00:04.000+0000
+Account,Fax,001gK00000Up9ciQAB,(336) 222-8000,2025-12-02T11:00:04.000+0000
+Account,AccountNumber,001gK00000Up9ciQAB,CD656092,2025-12-02T11:00:04.000+0000
+Account,Name,001gK00000Up9cjQAB,Pyramid Construction Inc.,2025-12-02T11:00:04.000+0000
+Account,Industry,001gK00000Up9cjQAB,Construction,2025-12-02T11:00:04.000+0000
+Account,Phone,001gK00000Up9cjQAB,(014) 427-4427,2025-12-02T11:00:04.000+0000
+Account,Website,001gK00000Up9cjQAB,www.pyramid.com,2025-12-02T11:00:04.000+0000
+Account,Type,001gK00000Up9cjQAB,Customer - Channel,2025-12-02T11:00:04.000+0000
+Account,ParentId,001gK00000Up9cjQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingStreet,001gK00000Up9cjQAB,2 Place Jussieu,2025-12-02T11:00:04.000+0000
+Account,BillingCity,001gK00000Up9cjQAB,Paris,2025-12-02T11:00:04.000+0000
+Account,BillingState,001gK00000Up9cjQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingPostalCode,001gK00000Up9cjQAB,75251,2025-12-02T11:00:04.000+0000
+Account,BillingCountry,001gK00000Up9cjQAB,France,2025-12-02T11:00:04.000+0000
+Account,BillingStateCode,001gK00000Up9cjQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingCountryCode,001gK00000Up9cjQAB,FR,2025-12-02T11:00:04.000+0000
+Account,BillingLatitude,001gK00000Up9cjQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingLongitude,001gK00000Up9cjQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingGeocodeAccuracy,001gK00000Up9cjQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingAddress,001gK00000Up9cjQAB,"OrderedDict([('city', 'Paris'), ('country', 'France'), ('countryCode', 'FR'), ('geocodeAccuracy', None), ('latitude', None), ('longitude', None), ('postalCode', '75251'), ('state', None), ('stateCode', None), ('street', '2 Place Jussieu')])",2025-12-02T11:00:04.000+0000
+Account,ShippingStreet,001gK00000Up9cjQAB,2 Place Jussieu,2025-12-02T11:00:04.000+0000
+Account,ShippingCity,001gK00000Up9cjQAB,Paris,2025-12-02T11:00:04.000+0000
+Account,ShippingState,001gK00000Up9cjQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingPostalCode,001gK00000Up9cjQAB,75251,2025-12-02T11:00:04.000+0000
+Account,ShippingCountry,001gK00000Up9cjQAB,France,2025-12-02T11:00:04.000+0000
+Account,ShippingStateCode,001gK00000Up9cjQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingCountryCode,001gK00000Up9cjQAB,FR,2025-12-02T11:00:04.000+0000
+Account,ShippingLatitude,001gK00000Up9cjQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingLongitude,001gK00000Up9cjQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingGeocodeAccuracy,001gK00000Up9cjQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingAddress,001gK00000Up9cjQAB,"OrderedDict([('city', 'Paris'), ('country', 'France'), ('countryCode', 'FR'), ('geocodeAccuracy', None), ('latitude', None), ('longitude', None), ('postalCode', '75251'), ('state', None), ('stateCode', None), ('street', '2 Place Jussieu')])",2025-12-02T11:00:04.000+0000
+Account,Fax,001gK00000Up9cjQAB,(014) 427-4428,2025-12-02T11:00:04.000+0000
+Account,AccountNumber,001gK00000Up9cjQAB,CC213425,2025-12-02T11:00:04.000+0000
+Account,Name,001gK00000Up9ckQAB,Dickenson plc,2025-12-02T11:00:04.000+0000
+Account,Industry,001gK00000Up9ckQAB,Consulting,2025-12-02T11:00:04.000+0000
+Account,Phone,001gK00000Up9ckQAB,(785) 241-6200,2025-12-02T11:00:04.000+0000
+Account,Website,001gK00000Up9ckQAB,dickenson-consulting.com,2025-12-02T11:00:04.000+0000
+Account,Type,001gK00000Up9ckQAB,Customer - Channel,2025-12-02T11:00:04.000+0000
+Account,ParentId,001gK00000Up9ckQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingStreet,001gK00000Up9ckQAB,1301 Hoch Drive,2025-12-02T11:00:04.000+0000
+Account,BillingCity,001gK00000Up9ckQAB,Lawrence,2025-12-02T11:00:04.000+0000
+Account,BillingState,001gK00000Up9ckQAB,KS,2025-12-02T11:00:04.000+0000
+Account,BillingPostalCode,001gK00000Up9ckQAB,66045,2025-12-02T11:00:04.000+0000
+Account,BillingCountry,001gK00000Up9ckQAB,USA,2025-12-02T11:00:04.000+0000
+Account,BillingStateCode,001gK00000Up9ckQAB,KS,2025-12-02T11:00:04.000+0000
+Account,BillingCountryCode,001gK00000Up9ckQAB,US,2025-12-02T11:00:04.000+0000
+Account,BillingLatitude,001gK00000Up9ckQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingLongitude,001gK00000Up9ckQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingGeocodeAccuracy,001gK00000Up9ckQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingAddress,001gK00000Up9ckQAB,"OrderedDict([('city', 'Lawrence'), ('country', 'USA'), ('countryCode', 'US'), ('geocodeAccuracy', None), ('latitude', None), ('longitude', None), ('postalCode', '66045'), ('state', 'KS'), ('stateCode', 'KS'), ('street', '1301 Hoch Drive')])",2025-12-02T11:00:04.000+0000
+Account,ShippingStreet,001gK00000Up9ckQAB,1301 Hoch Drive,2025-12-02T11:00:04.000+0000
+Account,ShippingCity,001gK00000Up9ckQAB,Lawrence,2025-12-02T11:00:04.000+0000
+Account,ShippingState,001gK00000Up9ckQAB,KS,2025-12-02T11:00:04.000+0000
+Account,ShippingPostalCode,001gK00000Up9ckQAB,66045,2025-12-02T11:00:04.000+0000
+Account,ShippingCountry,001gK00000Up9ckQAB,USA,2025-12-02T11:00:04.000+0000
+Account,ShippingStateCode,001gK00000Up9ckQAB,KS,2025-12-02T11:00:04.000+0000
+Account,ShippingCountryCode,001gK00000Up9ckQAB,US,2025-12-02T11:00:04.000+0000
+Account,ShippingLatitude,001gK00000Up9ckQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingLongitude,001gK00000Up9ckQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingGeocodeAccuracy,001gK00000Up9ckQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingAddress,001gK00000Up9ckQAB,"OrderedDict([('city', 'Lawrence'), ('country', 'USA'), ('countryCode', 'US'), ('geocodeAccuracy', None), ('latitude', None), ('longitude', None), ('postalCode', '66045'), ('state', 'KS'), ('stateCode', 'KS'), ('street', '1301 Hoch Drive')])",2025-12-02T11:00:04.000+0000
+Account,Fax,001gK00000Up9ckQAB,(785) 241-6201,2025-12-02T11:00:04.000+0000
+Account,AccountNumber,001gK00000Up9ckQAB,CC634267,2025-12-02T11:00:04.000+0000
+Account,Name,001gK00000Up9clQAB,Grand Hotels & Resorts Ltd,2025-12-02T11:00:04.000+0000
+Account,Industry,001gK00000Up9clQAB,Hospitality,2025-12-02T11:00:04.000+0000
+Account,Phone,001gK00000Up9clQAB,(312) 596-1000,2025-12-02T11:00:04.000+0000
+Account,Website,001gK00000Up9clQAB,www.grandhotels.com,2025-12-02T11:00:04.000+0000
+Account,Type,001gK00000Up9clQAB,Customer - Direct,2025-12-02T11:00:04.000+0000
+Account,ParentId,001gK00000Up9clQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingStreet,001gK00000Up9clQAB,"2334 N. Michigan Avenue, Suite 1500
+Chicago, IL 60601, USA",2025-12-02T11:00:04.000+0000
+Account,BillingCity,001gK00000Up9clQAB,Chicago,2025-12-02T11:00:04.000+0000
+Account,BillingState,001gK00000Up9clQAB,IL,2025-12-02T11:00:04.000+0000
+Account,BillingPostalCode,001gK00000Up9clQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingCountry,001gK00000Up9clQAB,United States,2025-12-02T11:00:04.000+0000
+Account,BillingStateCode,001gK00000Up9clQAB,IL,2025-12-02T11:00:04.000+0000
+Account,BillingCountryCode,001gK00000Up9clQAB,US,2025-12-02T11:00:04.000+0000
+Account,BillingLatitude,001gK00000Up9clQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingLongitude,001gK00000Up9clQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingGeocodeAccuracy,001gK00000Up9clQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingAddress,001gK00000Up9clQAB,"OrderedDict([('city', 'Chicago'), ('country', 'United States'), ('countryCode', 'US'), ('geocodeAccuracy', None), ('latitude', None), ('longitude', None), ('postalCode', None), ('state', 'IL'), ('stateCode', 'IL'), ('street', '2334 N. Michigan Avenue, Suite 1500\nChicago, IL 60601, USA')])",2025-12-02T11:00:04.000+0000
+Account,ShippingStreet,001gK00000Up9clQAB,"2334 N. Michigan Avenue, Suite 1500
+Chicago, IL 60601, USA",2025-12-02T11:00:04.000+0000
+Account,ShippingCity,001gK00000Up9clQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingState,001gK00000Up9clQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingPostalCode,001gK00000Up9clQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingCountry,001gK00000Up9clQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingStateCode,001gK00000Up9clQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingCountryCode,001gK00000Up9clQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingLatitude,001gK00000Up9clQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingLongitude,001gK00000Up9clQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingGeocodeAccuracy,001gK00000Up9clQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingAddress,001gK00000Up9clQAB,"OrderedDict([('city', None), ('country', None), ('countryCode', None), ('geocodeAccuracy', None), ('latitude', None), ('longitude', None), ('postalCode', None), ('state', None), ('stateCode', None), ('street', '2334 N. Michigan Avenue, Suite 1500\nChicago, IL 60601, USA')])",2025-12-02T11:00:04.000+0000
+Account,Fax,001gK00000Up9clQAB,(312) 596-1500,2025-12-02T11:00:04.000+0000
+Account,AccountNumber,001gK00000Up9clQAB,CD439877,2025-12-02T11:00:04.000+0000
+Account,Name,001gK00000Up9cmQAB,United Oil & Gas Corp.,2025-12-02T11:00:04.000+0000
+Account,Industry,001gK00000Up9cmQAB,Energy,2025-12-02T11:00:04.000+0000
+Account,Phone,001gK00000Up9cmQAB,(212) 842-5500,2025-12-02T11:00:04.000+0000
+Account,Website,001gK00000Up9cmQAB,http://www.uos.com,2025-12-02T11:00:04.000+0000
+Account,Type,001gK00000Up9cmQAB,Customer - Direct,2025-12-02T11:00:04.000+0000
+Account,ParentId,001gK00000Up9cmQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingStreet,001gK00000Up9cmQAB,"1301 Avenue of the Americas 
+New York, NY 10019
+USA",2025-12-02T11:00:04.000+0000
+Account,BillingCity,001gK00000Up9cmQAB,New York,2025-12-02T11:00:04.000+0000
+Account,BillingState,001gK00000Up9cmQAB,NY,2025-12-02T11:00:04.000+0000
+Account,BillingPostalCode,001gK00000Up9cmQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingCountry,001gK00000Up9cmQAB,United States,2025-12-02T11:00:04.000+0000
+Account,BillingStateCode,001gK00000Up9cmQAB,NY,2025-12-02T11:00:04.000+0000
+Account,BillingCountryCode,001gK00000Up9cmQAB,US,2025-12-02T11:00:04.000+0000
+Account,BillingLatitude,001gK00000Up9cmQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingLongitude,001gK00000Up9cmQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingGeocodeAccuracy,001gK00000Up9cmQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingAddress,001gK00000Up9cmQAB,"OrderedDict([('city', 'New York'), ('country', 'United States'), ('countryCode', 'US'), ('geocodeAccuracy', None), ('latitude', None), ('longitude', None), ('postalCode', None), ('state', 'NY'), ('stateCode', 'NY'), ('street', '1301 Avenue of the Americas \r\nNew York, NY 10019\r\nUSA')])",2025-12-02T11:00:04.000+0000
+Account,ShippingStreet,001gK00000Up9cmQAB,"1301 Avenue of the Americas 
+New York, NY 10019
+USA",2025-12-02T11:00:04.000+0000
+Account,ShippingCity,001gK00000Up9cmQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingState,001gK00000Up9cmQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingPostalCode,001gK00000Up9cmQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingCountry,001gK00000Up9cmQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingStateCode,001gK00000Up9cmQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingCountryCode,001gK00000Up9cmQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingLatitude,001gK00000Up9cmQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingLongitude,001gK00000Up9cmQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingGeocodeAccuracy,001gK00000Up9cmQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingAddress,001gK00000Up9cmQAB,"OrderedDict([('city', None), ('country', None), ('countryCode', None), ('geocodeAccuracy', None), ('latitude', None), ('longitude', None), ('postalCode', None), ('state', None), ('stateCode', None), ('street', '1301 Avenue of the Americas \r\nNew York, NY 10019\r\nUSA')])",2025-12-02T11:00:04.000+0000
+Account,Fax,001gK00000Up9cmQAB,(212) 842-5501,2025-12-02T11:00:04.000+0000
+Account,AccountNumber,001gK00000Up9cmQAB,CD355118,2025-12-02T11:00:04.000+0000
+Account,Name,001gK00000Up9cnQAB,Express Logistics and Transport,2025-12-02T11:00:04.000+0000
+Account,Industry,001gK00000Up9cnQAB,Transportation,2025-12-02T11:00:04.000+0000
+Account,Phone,001gK00000Up9cnQAB,(503) 421-7800,2025-12-02T11:00:04.000+0000
+Account,Website,001gK00000Up9cnQAB,www.expressl&t.net,2025-12-02T11:00:04.000+0000
+Account,Type,001gK00000Up9cnQAB,Customer - Channel,2025-12-02T11:00:04.000+0000
+Account,ParentId,001gK00000Up9cnQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingStreet,001gK00000Up9cnQAB,"620 SW 5th Avenue Suite 400
+Portland, Oregon 97204
+United States",2025-12-02T11:00:04.000+0000
+Account,BillingCity,001gK00000Up9cnQAB,Portland,2025-12-02T11:00:04.000+0000
+Account,BillingState,001gK00000Up9cnQAB,OR,2025-12-02T11:00:04.000+0000
+Account,BillingPostalCode,001gK00000Up9cnQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingCountry,001gK00000Up9cnQAB,United States,2025-12-02T11:00:04.000+0000
+Account,BillingStateCode,001gK00000Up9cnQAB,OR,2025-12-02T11:00:04.000+0000
+Account,BillingCountryCode,001gK00000Up9cnQAB,US,2025-12-02T11:00:04.000+0000
+Account,BillingLatitude,001gK00000Up9cnQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingLongitude,001gK00000Up9cnQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingGeocodeAccuracy,001gK00000Up9cnQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingAddress,001gK00000Up9cnQAB,"OrderedDict([('city', 'Portland'), ('country', 'United States'), ('countryCode', 'US'), ('geocodeAccuracy', None), ('latitude', None), ('longitude', None), ('postalCode', None), ('state', 'OR'), ('stateCode', 'OR'), ('street', '620 SW 5th Avenue Suite 400\nPortland, Oregon 97204\nUnited States')])",2025-12-02T11:00:04.000+0000
+Account,ShippingStreet,001gK00000Up9cnQAB,"620 SW 5th Avenue Suite 400
+Portland, Oregon 97204
+United States",2025-12-02T11:00:04.000+0000
+Account,ShippingCity,001gK00000Up9cnQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingState,001gK00000Up9cnQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingPostalCode,001gK00000Up9cnQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingCountry,001gK00000Up9cnQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingStateCode,001gK00000Up9cnQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingCountryCode,001gK00000Up9cnQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingLatitude,001gK00000Up9cnQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingLongitude,001gK00000Up9cnQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingGeocodeAccuracy,001gK00000Up9cnQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingAddress,001gK00000Up9cnQAB,"OrderedDict([('city', None), ('country', None), ('countryCode', None), ('geocodeAccuracy', None), ('latitude', None), ('longitude', None), ('postalCode', None), ('state', None), ('stateCode', None), ('street', '620 SW 5th Avenue Suite 400\nPortland, Oregon 97204\nUnited States')])",2025-12-02T11:00:04.000+0000
+Account,Fax,001gK00000Up9cnQAB,(503) 421-7801,2025-12-02T11:00:04.000+0000
+Account,AccountNumber,001gK00000Up9cnQAB,CC947211,2025-12-02T11:00:04.000+0000
+Account,Name,001gK00000Up9coQAB,University of Arizona,2025-12-02T11:00:04.000+0000
+Account,Industry,001gK00000Up9coQAB,Education,2025-12-02T11:00:04.000+0000
+Account,Phone,001gK00000Up9coQAB,(520) 773-9050,2025-12-02T11:00:04.000+0000
+Account,Website,001gK00000Up9coQAB,www.universityofarizona.com,2025-12-02T11:00:04.000+0000
+Account,Type,001gK00000Up9coQAB,Customer - Direct,2025-12-02T11:00:04.000+0000
+Account,ParentId,001gK00000Up9coQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingStreet,001gK00000Up9coQAB,"888 N Euclid 
+Hallis Center, Room 501
+Tucson, AZ 85721
+United States",2025-12-02T11:00:04.000+0000
+Account,BillingCity,001gK00000Up9coQAB,Tucson,2025-12-02T11:00:04.000+0000
+Account,BillingState,001gK00000Up9coQAB,AZ,2025-12-02T11:00:04.000+0000
+Account,BillingPostalCode,001gK00000Up9coQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingCountry,001gK00000Up9coQAB,United States,2025-12-02T11:00:04.000+0000
+Account,BillingStateCode,001gK00000Up9coQAB,AZ,2025-12-02T11:00:04.000+0000
+Account,BillingCountryCode,001gK00000Up9coQAB,US,2025-12-02T11:00:04.000+0000
+Account,BillingLatitude,001gK00000Up9coQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingLongitude,001gK00000Up9coQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingGeocodeAccuracy,001gK00000Up9coQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingAddress,001gK00000Up9coQAB,"OrderedDict([('city', 'Tucson'), ('country', 'United States'), ('countryCode', 'US'), ('geocodeAccuracy', None), ('latitude', None), ('longitude', None), ('postalCode', None), ('state', 'AZ'), ('stateCode', 'AZ'), ('street', '888 N Euclid \nHallis Center, Room 501\nTucson, AZ 85721\nUnited States')])",2025-12-02T11:00:04.000+0000
+Account,ShippingStreet,001gK00000Up9coQAB,"888 N Euclid 
+Hallis Center, Room 501
+Tucson, AZ 85721
+United States",2025-12-02T11:00:04.000+0000
+Account,ShippingCity,001gK00000Up9coQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingState,001gK00000Up9coQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingPostalCode,001gK00000Up9coQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingCountry,001gK00000Up9coQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingStateCode,001gK00000Up9coQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingCountryCode,001gK00000Up9coQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingLatitude,001gK00000Up9coQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingLongitude,001gK00000Up9coQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingGeocodeAccuracy,001gK00000Up9coQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingAddress,001gK00000Up9coQAB,"OrderedDict([('city', None), ('country', None), ('countryCode', None), ('geocodeAccuracy', None), ('latitude', None), ('longitude', None), ('postalCode', None), ('state', None), ('stateCode', None), ('street', '888 N Euclid \nHallis Center, Room 501\nTucson, AZ 85721\nUnited States')])",2025-12-02T11:00:04.000+0000
+Account,Fax,001gK00000Up9coQAB,(520) 773-9060,2025-12-02T11:00:04.000+0000
+Account,AccountNumber,001gK00000Up9coQAB,CD736025,2025-12-02T11:00:04.000+0000
+Account,Name,001gK00000Up9cpQAB,"United Oil & Gas, UK",2025-12-02T11:00:04.000+0000
+Account,Industry,001gK00000Up9cpQAB,Energy,2025-12-02T11:00:04.000+0000
+Account,Phone,001gK00000Up9cpQAB,+44 191 4956203,2025-12-02T11:00:04.000+0000
+Account,Website,001gK00000Up9cpQAB,http://www.uos.com,2025-12-02T11:00:04.000+0000
+Account,Type,001gK00000Up9cpQAB,Customer - Direct,2025-12-02T11:00:04.000+0000
+Account,ParentId,001gK00000Up9cpQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingStreet,001gK00000Up9cpQAB,"Kings Park, 17th Avenue, Team Valley Trading Estate,
+Gateshead, Tyne and Wear NE26 3HS
+United Kingdom",2025-12-02T11:00:04.000+0000
+Account,BillingCity,001gK00000Up9cpQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingState,001gK00000Up9cpQAB,UK,2025-12-02T11:00:04.000+0000
+Account,BillingPostalCode,001gK00000Up9cpQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingCountry,001gK00000Up9cpQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingStateCode,001gK00000Up9cpQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingCountryCode,001gK00000Up9cpQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingLatitude,001gK00000Up9cpQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingLongitude,001gK00000Up9cpQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingGeocodeAccuracy,001gK00000Up9cpQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingAddress,001gK00000Up9cpQAB,"OrderedDict([('city', None), ('country', None), ('countryCode', None), ('geocodeAccuracy', None), ('latitude', None), ('longitude', None), ('postalCode', None), ('state', 'UK'), ('stateCode', None), ('street', 'Kings Park, 17th Avenue, Team Valley Trading Estate,\nGateshead, Tyne and Wear NE26 3HS\nUnited Kingdom')])",2025-12-02T11:00:04.000+0000
+Account,ShippingStreet,001gK00000Up9cpQAB,"Kings Park, 17th Avenue, Team Valley Trading Estate,
+Gateshead, Tyne and Wear NE26 3HS
+United Kingdom",2025-12-02T11:00:04.000+0000
+Account,ShippingCity,001gK00000Up9cpQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingState,001gK00000Up9cpQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingPostalCode,001gK00000Up9cpQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingCountry,001gK00000Up9cpQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingStateCode,001gK00000Up9cpQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingCountryCode,001gK00000Up9cpQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingLatitude,001gK00000Up9cpQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingLongitude,001gK00000Up9cpQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingGeocodeAccuracy,001gK00000Up9cpQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingAddress,001gK00000Up9cpQAB,"OrderedDict([('city', None), ('country', None), ('countryCode', None), ('geocodeAccuracy', None), ('latitude', None), ('longitude', None), ('postalCode', None), ('state', None), ('stateCode', None), ('street', 'Kings Park, 17th Avenue, Team Valley Trading Estate,\nGateshead, Tyne and Wear NE26 3HS\nUnited Kingdom')])",2025-12-02T11:00:04.000+0000
+Account,Fax,001gK00000Up9cpQAB,+44 191 4956620,2025-12-02T11:00:04.000+0000
+Account,AccountNumber,001gK00000Up9cpQAB,CD355119-A,2025-12-02T11:00:04.000+0000
+Account,Name,001gK00000Up9cqQAB,"United Oil & Gas, Singapore",2025-12-02T11:00:04.000+0000
+Account,Industry,001gK00000Up9cqQAB,Energy,2025-12-02T11:00:04.000+0000
+Account,Phone,001gK00000Up9cqQAB,(650) 450-8810,2025-12-02T11:00:04.000+0000
+Account,Website,001gK00000Up9cqQAB,http://www.uos.com,2025-12-02T11:00:04.000+0000
+Account,Type,001gK00000Up9cqQAB,Customer - Direct,2025-12-02T11:00:04.000+0000
+Account,ParentId,001gK00000Up9cqQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingStreet,001gK00000Up9cqQAB,"9 Tagore Lane
+Singapore, Singapore 787472
+Singapore",2025-12-02T11:00:04.000+0000
+Account,BillingCity,001gK00000Up9cqQAB,Singapore,2025-12-02T11:00:04.000+0000
+Account,BillingState,001gK00000Up9cqQAB,Singapore,2025-12-02T11:00:04.000+0000
+Account,BillingPostalCode,001gK00000Up9cqQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingCountry,001gK00000Up9cqQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingStateCode,001gK00000Up9cqQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingCountryCode,001gK00000Up9cqQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingLatitude,001gK00000Up9cqQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingLongitude,001gK00000Up9cqQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingGeocodeAccuracy,001gK00000Up9cqQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingAddress,001gK00000Up9cqQAB,"OrderedDict([('city', 'Singapore'), ('country', None), ('countryCode', None), ('geocodeAccuracy', None), ('latitude', None), ('longitude', None), ('postalCode', None), ('state', 'Singapore'), ('stateCode', None), ('street', '9 Tagore Lane\nSingapore, Singapore 787472\nSingapore')])",2025-12-02T11:00:04.000+0000
+Account,ShippingStreet,001gK00000Up9cqQAB,"9 Tagore Lane
+Singapore, Singapore 787472
+Singapore",2025-12-02T11:00:04.000+0000
+Account,ShippingCity,001gK00000Up9cqQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingState,001gK00000Up9cqQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingPostalCode,001gK00000Up9cqQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingCountry,001gK00000Up9cqQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingStateCode,001gK00000Up9cqQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingCountryCode,001gK00000Up9cqQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingLatitude,001gK00000Up9cqQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingLongitude,001gK00000Up9cqQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingGeocodeAccuracy,001gK00000Up9cqQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingAddress,001gK00000Up9cqQAB,"OrderedDict([('city', None), ('country', None), ('countryCode', None), ('geocodeAccuracy', None), ('latitude', None), ('longitude', None), ('postalCode', None), ('state', None), ('stateCode', None), ('street', '9 Tagore Lane\nSingapore, Singapore 787472\nSingapore')])",2025-12-02T11:00:04.000+0000
+Account,Fax,001gK00000Up9cqQAB,(650) 450-8820,2025-12-02T11:00:04.000+0000
+Account,AccountNumber,001gK00000Up9cqQAB,CD355120-B,2025-12-02T11:00:04.000+0000
+Account,Name,001gK00000Up9crQAB,GenePoint,2025-12-02T11:00:04.000+0000
+Account,Industry,001gK00000Up9crQAB,Biotechnology,2025-12-02T11:00:04.000+0000
+Account,Phone,001gK00000Up9crQAB,(650) 867-3450,2025-12-02T11:00:04.000+0000
+Account,Website,001gK00000Up9crQAB,www.genepoint.com,2025-12-02T11:00:04.000+0000
+Account,Type,001gK00000Up9crQAB,Customer - Channel,2025-12-02T11:00:04.000+0000
+Account,ParentId,001gK00000Up9crQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingStreet,001gK00000Up9crQAB,"345 Shoreline Park
+Mountain View, CA 94043
+USA",2025-12-02T11:00:04.000+0000
+Account,BillingCity,001gK00000Up9crQAB,Mountain View,2025-12-02T11:00:04.000+0000
+Account,BillingState,001gK00000Up9crQAB,CA,2025-12-02T11:00:04.000+0000
+Account,BillingPostalCode,001gK00000Up9crQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingCountry,001gK00000Up9crQAB,United States,2025-12-02T11:00:04.000+0000
+Account,BillingStateCode,001gK00000Up9crQAB,CA,2025-12-02T11:00:04.000+0000
+Account,BillingCountryCode,001gK00000Up9crQAB,US,2025-12-02T11:00:04.000+0000
+Account,BillingLatitude,001gK00000Up9crQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingLongitude,001gK00000Up9crQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingGeocodeAccuracy,001gK00000Up9crQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingAddress,001gK00000Up9crQAB,"OrderedDict([('city', 'Mountain View'), ('country', 'United States'), ('countryCode', 'US'), ('geocodeAccuracy', None), ('latitude', None), ('longitude', None), ('postalCode', None), ('state', 'CA'), ('stateCode', 'CA'), ('street', '345 Shoreline Park\nMountain View, CA 94043\nUSA')])",2025-12-02T11:00:04.000+0000
+Account,ShippingStreet,001gK00000Up9crQAB,"345 Shoreline Park
+Mountain View, CA 94043
+USA",2025-12-02T11:00:04.000+0000
+Account,ShippingCity,001gK00000Up9crQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingState,001gK00000Up9crQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingPostalCode,001gK00000Up9crQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingCountry,001gK00000Up9crQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingStateCode,001gK00000Up9crQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingCountryCode,001gK00000Up9crQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingLatitude,001gK00000Up9crQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingLongitude,001gK00000Up9crQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingGeocodeAccuracy,001gK00000Up9crQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingAddress,001gK00000Up9crQAB,"OrderedDict([('city', None), ('country', None), ('countryCode', None), ('geocodeAccuracy', None), ('latitude', None), ('longitude', None), ('postalCode', None), ('state', None), ('stateCode', None), ('street', '345 Shoreline Park\nMountain View, CA 94043\nUSA')])",2025-12-02T11:00:04.000+0000
+Account,Fax,001gK00000Up9crQAB,(650) 867-9895,2025-12-02T11:00:04.000+0000
+Account,AccountNumber,001gK00000Up9crQAB,CC978213,2025-12-02T11:00:04.000+0000
+Account,Name,001gK00000Up9csQAB,sForce,2025-12-02T11:00:04.000+0000
+Account,Industry,001gK00000Up9csQAB,,2025-12-02T11:00:04.000+0000
+Account,Phone,001gK00000Up9csQAB,(415) 901-7000,2025-12-02T11:00:04.000+0000
+Account,Website,001gK00000Up9csQAB,www.sforce.com,2025-12-02T11:00:04.000+0000
+Account,Type,001gK00000Up9csQAB,,2025-12-02T11:00:04.000+0000
+Account,ParentId,001gK00000Up9csQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingStreet,001gK00000Up9csQAB,The Landmark @ One Market,2025-12-02T11:00:04.000+0000
+Account,BillingCity,001gK00000Up9csQAB,San Francisco,2025-12-02T11:00:04.000+0000
+Account,BillingState,001gK00000Up9csQAB,CA,2025-12-02T11:00:04.000+0000
+Account,BillingPostalCode,001gK00000Up9csQAB,94087,2025-12-02T11:00:04.000+0000
+Account,BillingCountry,001gK00000Up9csQAB,US,2025-12-02T11:00:04.000+0000
+Account,BillingStateCode,001gK00000Up9csQAB,CA,2025-12-02T11:00:04.000+0000
+Account,BillingCountryCode,001gK00000Up9csQAB,US,2025-12-02T11:00:04.000+0000
+Account,BillingLatitude,001gK00000Up9csQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingLongitude,001gK00000Up9csQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingGeocodeAccuracy,001gK00000Up9csQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingAddress,001gK00000Up9csQAB,"OrderedDict([('city', 'San Francisco'), ('country', 'US'), ('countryCode', 'US'), ('geocodeAccuracy', None), ('latitude', None), ('longitude', None), ('postalCode', '94087'), ('state', 'CA'), ('stateCode', 'CA'), ('street', 'The Landmark @ One Market')])",2025-12-02T11:00:04.000+0000
+Account,ShippingStreet,001gK00000Up9csQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingCity,001gK00000Up9csQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingState,001gK00000Up9csQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingPostalCode,001gK00000Up9csQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingCountry,001gK00000Up9csQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingStateCode,001gK00000Up9csQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingCountryCode,001gK00000Up9csQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingLatitude,001gK00000Up9csQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingLongitude,001gK00000Up9csQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingGeocodeAccuracy,001gK00000Up9csQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingAddress,001gK00000Up9csQAB,,2025-12-02T11:00:04.000+0000
+Account,Fax,001gK00000Up9csQAB,(415) 901-7002,2025-12-02T11:00:04.000+0000
+Account,AccountNumber,001gK00000Up9csQAB,,2025-12-02T11:00:04.000+0000
+Account,Name,001gK00000Up9ctQAB,Sample Account for Entitlements,2025-12-02T11:00:04.000+0000
+Account,Industry,001gK00000Up9ctQAB,,2025-12-02T11:00:04.000+0000
+Account,Phone,001gK00000Up9ctQAB,,2025-12-02T11:00:04.000+0000
+Account,Website,001gK00000Up9ctQAB,,2025-12-02T11:00:04.000+0000
+Account,Type,001gK00000Up9ctQAB,,2025-12-02T11:00:04.000+0000
+Account,ParentId,001gK00000Up9ctQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingStreet,001gK00000Up9ctQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingCity,001gK00000Up9ctQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingState,001gK00000Up9ctQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingPostalCode,001gK00000Up9ctQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingCountry,001gK00000Up9ctQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingStateCode,001gK00000Up9ctQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingCountryCode,001gK00000Up9ctQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingLatitude,001gK00000Up9ctQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingLongitude,001gK00000Up9ctQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingGeocodeAccuracy,001gK00000Up9ctQAB,,2025-12-02T11:00:04.000+0000
+Account,BillingAddress,001gK00000Up9ctQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingStreet,001gK00000Up9ctQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingCity,001gK00000Up9ctQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingState,001gK00000Up9ctQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingPostalCode,001gK00000Up9ctQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingCountry,001gK00000Up9ctQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingStateCode,001gK00000Up9ctQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingCountryCode,001gK00000Up9ctQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingLatitude,001gK00000Up9ctQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingLongitude,001gK00000Up9ctQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingGeocodeAccuracy,001gK00000Up9ctQAB,,2025-12-02T11:00:04.000+0000
+Account,ShippingAddress,001gK00000Up9ctQAB,,2025-12-02T11:00:04.000+0000
+Account,Fax,001gK00000Up9ctQAB,,2025-12-02T11:00:04.000+0000
+Account,AccountNumber,001gK00000Up9ctQAB,,2025-12-02T11:00:04.000+0000
+Account,Name,001gK00000WH0KXQA1,Sarah Irshad,2025-12-10T11:59:42.000+0000
+Account,Industry,001gK00000WH0KXQA1,,2025-12-10T11:59:42.000+0000
+Account,Phone,001gK00000WH0KXQA1,08178010032,2025-12-10T11:59:42.000+0000
+Account,Website,001gK00000WH0KXQA1,,2025-12-10T11:59:42.000+0000
+Account,Type,001gK00000WH0KXQA1,,2025-12-10T11:59:42.000+0000
+Account,ParentId,001gK00000WH0KXQA1,,2025-12-10T11:59:42.000+0000
+Account,BillingStreet,001gK00000WH0KXQA1,,2025-12-10T11:59:42.000+0000
+Account,BillingCity,001gK00000WH0KXQA1,Delhi,2025-12-10T11:59:42.000+0000
+Account,BillingState,001gK00000WH0KXQA1,,2025-12-10T11:59:42.000+0000
+Account,BillingPostalCode,001gK00000WH0KXQA1,110025,2025-12-10T11:59:42.000+0000
+Account,BillingCountry,001gK00000WH0KXQA1,,2025-12-10T11:59:42.000+0000
+Account,BillingStateCode,001gK00000WH0KXQA1,,2025-12-10T11:59:42.000+0000
+Account,BillingCountryCode,001gK00000WH0KXQA1,,2025-12-10T11:59:42.000+0000
+Account,BillingLatitude,001gK00000WH0KXQA1,,2025-12-10T11:59:42.000+0000
+Account,BillingLongitude,001gK00000WH0KXQA1,,2025-12-10T11:59:42.000+0000
+Account,BillingGeocodeAccuracy,001gK00000WH0KXQA1,,2025-12-10T11:59:42.000+0000
+Account,BillingAddress,001gK00000WH0KXQA1,"OrderedDict([('city', 'Delhi'), ('country', None), ('countryCode', None), ('geocodeAccuracy', None), ('latitude', None), ('longitude', None), ('postalCode', '110025'), ('state', None), ('stateCode', None), ('street', None)])",2025-12-10T11:59:42.000+0000
+Account,ShippingStreet,001gK00000WH0KXQA1,,2025-12-10T11:59:42.000+0000
+Account,ShippingCity,001gK00000WH0KXQA1,,2025-12-10T11:59:42.000+0000
+Account,ShippingState,001gK00000WH0KXQA1,,2025-12-10T11:59:42.000+0000
+Account,ShippingPostalCode,001gK00000WH0KXQA1,,2025-12-10T11:59:42.000+0000
+Account,ShippingCountry,001gK00000WH0KXQA1,,2025-12-10T11:59:42.000+0000
+Account,ShippingStateCode,001gK00000WH0KXQA1,,2025-12-10T11:59:42.000+0000
+Account,ShippingCountryCode,001gK00000WH0KXQA1,,2025-12-10T11:59:42.000+0000
+Account,ShippingLatitude,001gK00000WH0KXQA1,,2025-12-10T11:59:42.000+0000
+Account,ShippingLongitude,001gK00000WH0KXQA1,,2025-12-10T11:59:42.000+0000
+Account,ShippingGeocodeAccuracy,001gK00000WH0KXQA1,,2025-12-10T11:59:42.000+0000
+Account,ShippingAddress,001gK00000WH0KXQA1,,2025-12-10T11:59:42.000+0000
+Account,Fax,001gK00000WH0KXQA1,,2025-12-10T11:59:42.000+0000
+Account,AccountNumber,001gK00000WH0KXQA1,999,2025-12-10T11:59:42.000+0000
+Teacher__c,Email__c,a05gK00000bZR35QAG,xyz@gmail.com,2025-12-12T09:51:38.000+0000
+Teacher__c,Phone__c,a05gK00000bZR35QAG,9787878787,2025-12-12T09:51:38.000+0000
+Teacher__c,Experience__c,a05gK00000bZR35QAG,4.0,2025-12-12T09:51:38.000+0000
+Teacher__c,OwnerId,a05gK00000bZR35QAG,005gK00000YnKlBQAV,2025-12-12T09:51:38.000+0000
+Teacher__c,Name,a05gK00000bZR35QAG,Alison,2025-12-12T09:51:38.000+0000
+Teacher__c,LastActivityDate,a05gK00000bZR35QAG,,2025-12-12T09:51:38.000+0000
+Teacher__c,LastViewedDate,a05gK00000bZR35QAG,2025-12-12T09:51:40.000+0000,2025-12-12T09:51:38.000+0000
+Teacher__c,LastReferencedDate,a05gK00000bZR35QAG,2025-12-12T09:51:40.000+0000,2025-12-12T09:51:38.000+0000
+Teacher__c,Primary_Course__c,a05gK00000bZR35QAG,a04gK000003OorZQAS,2025-12-12T09:51:38.000+0000
+Teacher__c,Active__c,a05gK00000bZR35QAG,True,2025-12-12T09:51:38.000+0000
+Teacher__c,Course__c,a05gK00000bZR35QAG,,2025-12-12T09:51:38.000+0000
+Teacher__c,Email__c,a05gK00000bbUKBQA2,,2025-12-12T10:21:18.000+0000
+Teacher__c,Phone__c,a05gK00000bbUKBQA2,,2025-12-12T10:21:18.000+0000
+Teacher__c,Experience__c,a05gK00000bbUKBQA2,,2025-12-12T10:21:18.000+0000
+Teacher__c,OwnerId,a05gK00000bbUKBQA2,005gK00000YnKlBQAV,2025-12-12T10:21:18.000+0000
+Teacher__c,Name,a05gK00000bbUKBQA2,Teacher_1,2025-12-12T10:21:18.000+0000
+Teacher__c,LastActivityDate,a05gK00000bbUKBQA2,,2025-12-12T10:21:18.000+0000
+Teacher__c,LastViewedDate,a05gK00000bbUKBQA2,,2025-12-12T10:21:18.000+0000
+Teacher__c,LastReferencedDate,a05gK00000bbUKBQA2,,2025-12-12T10:21:18.000+0000
+Teacher__c,Primary_Course__c,a05gK00000bbUKBQA2,,2025-12-12T10:21:18.000+0000
+Teacher__c,Active__c,a05gK00000bbUKBQA2,True,2025-12-12T10:21:18.000+0000
+Teacher__c,Course__c,a05gK00000bbUKBQA2,,2025-12-12T10:21:18.000+0000
+Teacher__c,Email__c,a05gK00000bbUKCQA2,,2025-12-12T10:21:18.000+0000
+Teacher__c,Phone__c,a05gK00000bbUKCQA2,,2025-12-12T10:21:18.000+0000
+Teacher__c,Experience__c,a05gK00000bbUKCQA2,,2025-12-12T10:21:18.000+0000
+Teacher__c,OwnerId,a05gK00000bbUKCQA2,005gK00000YnKlBQAV,2025-12-12T10:21:18.000+0000
+Teacher__c,Name,a05gK00000bbUKCQA2,Teacher_2,2025-12-12T10:21:18.000+0000
+Teacher__c,LastActivityDate,a05gK00000bbUKCQA2,,2025-12-12T10:21:18.000+0000
+Teacher__c,LastViewedDate,a05gK00000bbUKCQA2,,2025-12-12T10:21:18.000+0000
+Teacher__c,LastReferencedDate,a05gK00000bbUKCQA2,,2025-12-12T10:21:18.000+0000
+Teacher__c,Primary_Course__c,a05gK00000bbUKCQA2,,2025-12-12T10:21:18.000+0000
+Teacher__c,Active__c,a05gK00000bbUKCQA2,True,2025-12-12T10:21:18.000+0000
+Teacher__c,Course__c,a05gK00000bbUKCQA2,,2025-12-12T10:21:18.000+0000
+Teacher__c,Email__c,a05gK00000bbUKDQA2,,2025-12-12T10:21:18.000+0000
+Teacher__c,Phone__c,a05gK00000bbUKDQA2,,2025-12-12T10:21:18.000+0000
+Teacher__c,Experience__c,a05gK00000bbUKDQA2,,2025-12-12T10:21:18.000+0000
+Teacher__c,OwnerId,a05gK00000bbUKDQA2,005gK00000YnKlBQAV,2025-12-12T10:21:18.000+0000
+Teacher__c,Name,a05gK00000bbUKDQA2,Teacher_3,2025-12-12T10:21:18.000+0000
+Teacher__c,LastActivityDate,a05gK00000bbUKDQA2,,2025-12-12T10:21:18.000+0000
+Teacher__c,LastViewedDate,a05gK00000bbUKDQA2,,2025-12-12T10:21:18.000+0000
+Teacher__c,LastReferencedDate,a05gK00000bbUKDQA2,,2025-12-12T10:21:18.000+0000
+Teacher__c,Primary_Course__c,a05gK00000bbUKDQA2,,2025-12-12T10:21:18.000+0000
+Teacher__c,Active__c,a05gK00000bbUKDQA2,True,2025-12-12T10:21:18.000+0000
+Teacher__c,Course__c,a05gK00000bbUKDQA2,,2025-12-12T10:21:18.000+0000
+Teacher__c,Email__c,a05gK00000bhtstQAA,sarah.irshad@prolifics.com,2025-12-12T12:21:31.000+0000
+Teacher__c,Phone__c,a05gK00000bhtstQAA,9787878787,2025-12-12T12:21:31.000+0000
+Teacher__c,Experience__c,a05gK00000bhtstQAA,4.0,2025-12-12T12:21:31.000+0000
+Teacher__c,OwnerId,a05gK00000bhtstQAA,005gK00000YnKlBQAV,2025-12-12T12:21:31.000+0000
+Teacher__c,Name,a05gK00000bhtstQAA,Alison,2025-12-12T12:21:31.000+0000
+Teacher__c,LastActivityDate,a05gK00000bhtstQAA,,2025-12-12T12:21:31.000+0000
+Teacher__c,LastViewedDate,a05gK00000bhtstQAA,2025-12-12T12:21:33.000+0000,2025-12-12T12:21:31.000+0000
+Teacher__c,LastReferencedDate,a05gK00000bhtstQAA,2025-12-12T12:21:33.000+0000,2025-12-12T12:21:31.000+0000
+Teacher__c,Primary_Course__c,a05gK00000bhtstQAA,a04gK000003OorZQAS,2025-12-12T12:21:31.000+0000
+Teacher__c,Active__c,a05gK00000bhtstQAA,True,2025-12-12T12:21:31.000+0000
+Teacher__c,Course__c,a05gK00000bhtstQAA,,2025-12-12T12:21:31.000+0000
+Teacher__c,Email__c,a05gK00000gfgrTQAQ,sarah.irshad@prolifics.com,2025-12-16T06:45:19.000+0000
+Teacher__c,Phone__c,a05gK00000gfgrTQAQ,7373763,2025-12-16T06:45:19.000+0000
+Teacher__c,Experience__c,a05gK00000gfgrTQAQ,4.0,2025-12-16T06:45:19.000+0000
+Teacher__c,OwnerId,a05gK00000gfgrTQAQ,005gK00000YnKlBQAV,2025-12-16T06:45:19.000+0000
+Teacher__c,Name,a05gK00000gfgrTQAQ,ramu,2025-12-16T06:45:19.000+0000
+Teacher__c,LastActivityDate,a05gK00000gfgrTQAQ,,2025-12-16T06:45:19.000+0000
+Teacher__c,LastViewedDate,a05gK00000gfgrTQAQ,2025-12-16T06:45:29.000+0000,2025-12-16T06:45:19.000+0000
+Teacher__c,LastReferencedDate,a05gK00000gfgrTQAQ,2025-12-16T06:45:29.000+0000,2025-12-16T06:45:19.000+0000
+Teacher__c,Primary_Course__c,a05gK00000gfgrTQAQ,a04gK000003g3j2QAA,2025-12-16T06:45:19.000+0000
+Teacher__c,Active__c,a05gK00000gfgrTQAQ,True,2025-12-16T06:45:19.000+0000
+Teacher__c,Course__c,a05gK00000gfgrTQAQ,,2025-12-16T06:45:19.000+0000
+Teacher__c,Email__c,a05gK00000gfqyeQAA,sarah.irshad007@gmail.com,2025-12-16T06:41:31.000+0000
+Teacher__c,Phone__c,a05gK00000gfqyeQAA,08178010032,2025-12-16T06:41:31.000+0000
+Teacher__c,Experience__c,a05gK00000gfqyeQAA,4.0,2025-12-16T06:41:31.000+0000
+Teacher__c,OwnerId,a05gK00000gfqyeQAA,005gK00000YnKlBQAV,2025-12-16T06:41:31.000+0000
+Teacher__c,Name,a05gK00000gfqyeQAA,Yasmeen,2025-12-16T06:41:31.000+0000
+Teacher__c,LastActivityDate,a05gK00000gfqyeQAA,,2025-12-16T06:41:31.000+0000
+Teacher__c,LastViewedDate,a05gK00000gfqyeQAA,2025-12-16T06:41:31.000+0000,2025-12-16T06:41:31.000+0000
+Teacher__c,LastReferencedDate,a05gK00000gfqyeQAA,2025-12-16T06:41:31.000+0000,2025-12-16T06:41:31.000+0000
+Teacher__c,Primary_Course__c,a05gK00000gfqyeQAA,,2025-12-16T06:41:31.000+0000
+Teacher__c,Active__c,a05gK00000gfqyeQAA,True,2025-12-16T06:41:31.000+0000
+Teacher__c,Course__c,a05gK00000gfqyeQAA,"Maths, English, Physics",2025-12-16T06:41:31.000+0000
+Teacher__c,Email__c,a05gK00000ggH7LQAU,aish@xyz.com,2025-12-16T06:55:01.000+0000
+Teacher__c,Phone__c,a05gK00000ggH7LQAU,9891222556,2025-12-16T06:55:01.000+0000
+Teacher__c,Experience__c,a05gK00000ggH7LQAU,7.0,2025-12-16T06:55:01.000+0000
+Teacher__c,OwnerId,a05gK00000ggH7LQAU,005gK00000YnKlBQAV,2025-12-16T06:55:01.000+0000
+Teacher__c,Name,a05gK00000ggH7LQAU,aish,2025-12-16T06:55:01.000+0000
+Teacher__c,LastActivityDate,a05gK00000ggH7LQAU,,2025-12-16T06:55:01.000+0000
+Teacher__c,LastViewedDate,a05gK00000ggH7LQAU,2025-12-17T06:25:43.000+0000,2025-12-16T06:55:01.000+0000
+Teacher__c,LastReferencedDate,a05gK00000ggH7LQAU,2025-12-17T06:25:43.000+0000,2025-12-16T06:55:01.000+0000
+Teacher__c,Primary_Course__c,a05gK00000ggH7LQAU,a04gK000003OorZQAS,2025-12-16T06:55:01.000+0000
+Teacher__c,Active__c,a05gK00000ggH7LQAU,True,2025-12-16T06:55:01.000+0000
+Teacher__c,Course__c,a05gK00000ggH7LQAU,,2025-12-16T06:55:01.000+0000
+Teacher__c,Email__c,a05gK00000gmFJdQAM,,2025-12-16T08:48:24.000+0000
+Teacher__c,Phone__c,a05gK00000gmFJdQAM,0000000000,2025-12-16T08:48:24.000+0000
+Teacher__c,Experience__c,a05gK00000gmFJdQAM,,2025-12-16T08:48:24.000+0000
+Teacher__c,OwnerId,a05gK00000gmFJdQAM,005gK00000YnKlBQAV,2025-12-16T08:48:24.000+0000
+Teacher__c,Name,a05gK00000gmFJdQAM,ramu,2025-12-16T08:48:24.000+0000
+Teacher__c,LastActivityDate,a05gK00000gmFJdQAM,,2025-12-16T08:48:24.000+0000
+Teacher__c,LastViewedDate,a05gK00000gmFJdQAM,2025-12-16T08:48:26.000+0000,2025-12-16T08:48:24.000+0000
+Teacher__c,LastReferencedDate,a05gK00000gmFJdQAM,2025-12-16T08:48:26.000+0000,2025-12-16T08:48:24.000+0000
+Teacher__c,Primary_Course__c,a05gK00000gmFJdQAM,,2025-12-16T08:48:24.000+0000
+Teacher__c,Active__c,a05gK00000gmFJdQAM,True,2025-12-16T08:48:24.000+0000
+Teacher__c,Course__c,a05gK00000gmFJdQAM,,2025-12-16T08:48:24.000+0000

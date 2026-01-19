@@ -1,0 +1,9 @@
+simple-salesforce
+pandas
+numpy
+scikit-learn
+pyyaml
+python-dotenv
+PyJWT
+cryptography
+requests

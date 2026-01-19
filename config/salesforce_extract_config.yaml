@@ -1,0 +1,21 @@
+objects:
+  - Account
+  - Teacher__c
+
+sampling:
+  record_limit: 200
+  max_fields_per_object: 30
+
+priority_fields:
+  Account:
+    - Name
+    - Industry
+    - Phone
+    - Website
+
+  Teacher__c:
+    - Teacher_Name__c
+    - Email__c
+    - Phone__c
+    - Experience__c
+    - Salary__c

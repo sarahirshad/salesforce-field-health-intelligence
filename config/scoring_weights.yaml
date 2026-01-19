@@ -1,0 +1,5 @@
+weights:
+  population_rate: 0.30
+  freshness_score: 0.30
+  entropy_score: 0.20
+  volatility_score: 0.20
