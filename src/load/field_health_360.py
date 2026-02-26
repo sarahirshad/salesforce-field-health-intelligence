@@ -50,7 +50,21 @@ def get_field_health(object_name, field_name, field_health_360_df):
         (field_health_360_df["field_name"] == field_name)
     ]
 
+    # if result.empty:
+    #     return f"No data found for {object_name}.{field_name}"
+
     if result.empty:
-        return f"No data found for {object_name}.{field_name}"
+     return pd.DataFrame([{
+        "object_name": object_name,
+        "field_name": field_name,
+        "population_rate": 0,
+        "freshness_score": 0,
+        "entropy_score": 0,
+        "volatility_score": 0,
+        "field_health_score": 0,
+        "cluster_id": -1,
+        "health_category": "No Data",
+        "recommendation": "Populate this field"
+    }])
 
     return result

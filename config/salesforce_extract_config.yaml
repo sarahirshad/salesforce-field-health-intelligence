@@ -1,6 +1,7 @@
 objects:
-  - Account
-  - Teacher__c
+- Account
+- Teacher__c
+- Employe__c
 
 sampling:
   record_limit: 200
@@ -19,3 +20,9 @@ priority_fields:
     - Phone__c
     - Experience__c
     - Salary__c
+
+  Employe__c:
+    - Department__c
+    - Employee_ID__c
+    - Employment_Type__c
+    - Hiring_Manager__c

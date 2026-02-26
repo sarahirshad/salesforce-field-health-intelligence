@@ -66,33 +66,34 @@ def create_field(object_api_name, field_api_name, field_type, extra=None):
         <met:defaultValue>false</met:defaultValue>
         """
 
+    
     elif field_type == "picklist":
         if not extra or "values" not in extra:
             raise ValueError("❌ Picklist field requires values")
 
-        values_xml = "".join(
-            f"""
-            <met:valueSetDefinition>
-                <met:value>
-                    <met:fullName>{v}</met:fullName>
-                    <met:label>{v}</met:label>
-                    <met:default>false</met:default>
-                </met:value>
-            </met:valueSetDefinition>
-            """ for v in extra["values"]
-        )
+        values_xml = ""
+        for v in extra["values"]:
+            values_xml += f"""
+            <met:value>
+                <met:fullName>{v}</met:fullName>
+                <met:label>{v}</met:label>
+                <met:default>false</met:default>
+            </met:value>
+            """
 
         field_xml = f"""
         <met:type>Picklist</met:type>
-        {values_xml}
+        <met:valueSet>
+            <met:valueSetDefinition>
+                <met:sorted>false</met:sorted>
+                {values_xml}
+            </met:valueSetDefinition>
+        </met:valueSet>
         """
 
     else:
         raise ValueError(f"❌ Unsupported field type: {field_type}")
 
-    # -------------------------
-    # SOAP BODY
-    # -------------------------
     soap_body = f"""
     <env:Envelope xmlns:xsd="http://www.w3.org/2001/XMLSchema"
                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -119,7 +120,7 @@ def create_field(object_api_name, field_api_name, field_type, extra=None):
         "Content-Type": "text/xml",
         "SOAPAction": "create"
     }
-
+    
     print(f"🚀 Creating field {field_api_name} on {object_api_name} ({field_type})")
 
     response = requests.post(metadata_url, data=soap_body, headers=headers)

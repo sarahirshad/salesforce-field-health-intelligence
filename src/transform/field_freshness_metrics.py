@@ -1,64 +1,60 @@
 import pandas as pd
-import yaml
-from datetime import date
+from datetime import datetime
 
-def load_decay_config(config_path="config/field_decay_config.yaml"):
-    with open(config_path, "r") as f:
-        return yaml.safe_load(f)
 
-def calculate_field_freshness(field_values_df, field_metadata_df):
+def calculate_field_freshness(field_values_df, field_metadata_df=None):
     """
-    Final, timezone-proof freshness calculation
-    Uses pure Python date arithmetic (NO pandas datetime math)
+    Calculates numeric freshness score based on recency.
+    Newer dates => higher score
     """
-
-    decay_config = load_decay_config()
-    decay_windows = decay_config["decay_windows"]
-    default_decay = decay_config["default_decay_days"]
 
     df = field_values_df.copy()
 
-    # 1️⃣ Convert Salesforce timestamps → Python date (kills timezone forever)
-    df["last_modified_date"] = pd.to_datetime(
-        df["last_modified_date"], errors="coerce"
-    ).dt.date
+#     # Try parsing values as datetime
+#     df["parsed_date"] = pd.to_datetime(
+#     df["field_value"],
+#     format="ISO8601",
+#     errors="coerce"
 
-    # 2️⃣ Last update per field
-    last_update_df = (
-        df.groupby(["object_name", "field_name"], as_index=False)
-          ["last_modified_date"]
-          .max()
-          .rename(columns={"last_modified_date": "value_last_modified_date"})
+# )
+# --------------------------working code
+    df["parsed_date"] = pd.to_datetime(
+    df["field_value"],
+    errors="coerce",
+    utc=True
+).dt.tz_localize(None)
+
+
+   
+    # Keep only rows where date parsing succeeded
+    date_rows = df[df["parsed_date"].notna()].copy()
+
+    if date_rows.empty:
+        return pd.DataFrame(
+            columns=["object_name", "field_name", "freshness_score"]
+        )
+
+    # Get most recent date per field
+    latest_dates = (
+        date_rows
+        .groupby(["object_name", "field_name"])["parsed_date"]
+        .max()
+        .reset_index()
     )
 
-    # 3️⃣ Merge metadata
-    merged_df = last_update_df.merge(
-        field_metadata_df,
-        on=["object_name", "field_name"],
-        how="left"
+    # today = pd.Timestamp.utcnow()
+
+    today = pd.Timestamp.utcnow().tz_localize(None)
+
+    # Convert date → numeric freshness
+    latest_dates["days_since_update"] = (
+        today - latest_dates["parsed_date"]
+    ).dt.days
+
+    latest_dates["freshness_score"] = 1 / (
+        1 + latest_dates["days_since_update"]
     )
 
-    # 4️⃣ Pure Python date arithmetic (NO TZ, NO pandas datetime)
-    today = date.today()
-
-    merged_df["days_since_update"] = merged_df["value_last_modified_date"].apply(
-        lambda d: (today - d).days if pd.notnull(d) else None
-    )
-
-    # 5️⃣ Decay window per field type
-    merged_df["decay_days"] = (
-        merged_df["field_type"]
-        .astype(str)
-        .str.lower()
-        .map(decay_windows)
-        .fillna(default_decay)
-    )
-
-    # 6️⃣ Freshness score
-    merged_df["freshness_score"] = (
-        100 - (merged_df["days_since_update"] / merged_df["decay_days"]) * 100
-    ).clip(lower=0).round(2)
-
-    return merged_df[
+    return latest_dates[
         ["object_name", "field_name", "freshness_score"]
     ]

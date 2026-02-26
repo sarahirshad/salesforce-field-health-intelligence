@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Salesforce Field Health Intelligence</title>
+
+<style>
+
+/* ---------- Base Layout ---------- */
+
+body{
+    font-family:"Segoe UI",Arial,sans-serif;
+    background:#f4f7fb;
+}
+
+.container{
+    max-width:1200px;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+}
+
+h1{
+    text-align:center;
+    color:#0b2d5c;
+    margin-bottom:30px;
+}
+
+/* ---------- Cards ---------- */
+
+.card{
+    background:#f9fbff;
+    padding:20px;
+    border-radius:10px;
+    border:1px solid #dde6f3;
+    margin-bottom:20px;
+}
+
+label{
+    font-weight:600;
+    display:block;
+    margin-bottom:6px;
+}
+
+input, select{
+    width:100%;
+    padding:10px;
+    border-radius:8px;
+    border:1px solid #cfd8e6;
+}
+
+/* ---------- Buttons ---------- */
+
+.actions{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    align-items:center;
+    margin-top:20px;
+}
+
+.btn{
+    padding:12px 28px;
+    border:none;
+    border-radius:25px;
+    font-size:15px;
+    cursor:pointer;
+    color:white;
+    transition:0.2s;
+}
+
+.btn-blue{
+    background:linear-gradient(135deg,#1b6bff,#4fa3ff);
+}
+
+.btn-green{
+    background:linear-gradient(135deg,#1dbf73,#17a05d);
+}
+
+.btn:hover{
+    transform:translateY(-1px);
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* ---------- Toggle ---------- */
+
+.toggle{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.toggle input{
+    width:50px;
+    height:24px;
+}
+
+/* ---------- Premium Toggle ---------- */
+
+.toggle-switch{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-weight:600;
+    color:#0b2d5c;
+}
+
+.switch{
+    position:relative;
+    display:inline-block;
+    width:54px;
+    height:26px;
+}
+
+.switch input{
+    opacity:0;
+    width:0;
+    height:0;
+}
+
+.slider{
+    position:absolute;
+    cursor:pointer;
+    top:0;
+    left:0;
+    right:0;
+    bottom:0;
+    background:#cfd8e6;
+    border-radius:34px;
+    transition:0.3s;
+}
+
+.slider:before{
+    position:absolute;
+    content:"";
+    height:20px;
+    width:20px;
+    left:3px;
+    bottom:3px;
+    background:white;
+    border-radius:50%;
+    transition:0.3s;
+}
+
+.switch input:checked + .slider{
+    background:linear-gradient(135deg,#1b6bff,#4fa3ff);
+}
+
+.switch input:checked + .slider:before{
+    transform:translateX(26px);
+}
+
+.toggle-label{
+    font-size:14px;
+}
+
+/* ---------- Table ---------- */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:30px;
+    overflow:visible;
+    border-radius:10px;
+}
+
+thead{
+    background:#1b6bff;
+    color:white;
+}
+
+th,td{
+    padding:12px;
+    text-align:center;
+}
+
+tbody tr:nth-child(even){
+    background:#f5f8ff;
+}
+
+.badge-risky{
+    background:#ffe2e2;
+    color:#d60000;
+    padding:6px 12px;
+    border-radius:15px;
+    font-weight:600;
+}
+
+.badge-healthy{
+    background:#d4f7e6;
+    color:#0f8a52;
+    padding:6px 12px;
+    border-radius:15px;
+    font-weight:600;
+}
+
+.fix-btn{
+    background:#ff4d4d;
+    border:none;
+    color:white;
+    padding:8px 14px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.error-box{
+    background:#ffe5e5;
+    color:#b30000;
+    padding:14px;
+    border-radius:10px;
+    margin-top:15px;
+    display:none;
+    font-weight:600;
+    border-left:6px solid #ff4d4d;
+    box-shadow:0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* ---------- Tooltip Help Icons ---------- */
+
+/* ---------- FIXED TOOLTIP HELP ---------- */
+
+.th-help{
+    position:relative;
+    cursor:help;
+    white-space:nowrap;
+}
+
+.th-help span{
+    display:none;
+    position:absolute;
+    top:-45px;           /* show ABOVE column header */
+    left:50%;
+    transform:translateX(-50%);
+    background:#0b2d5c;
+    color:#fff;
+    padding:8px 12px;
+    border-radius:6px;
+    font-size:12px;
+    width:max-content;
+    max-width:220px;
+    white-space:normal;
+    z-index:9999;        /* VERY IMPORTANT */
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.th-help:hover span{
+    display:block;
+}
+
+.check-col{
+    width:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📈 ProTechDebt</h1>
+
+<!-- Object Input -->
+<div class="card">
+<label>Object API Name</label>
+<input id="objectInput" placeholder="Account">
+</div>
+
+<!-- Fields -->
+<div class="card">
+<label>Select Fields (CTRL / CMD for multiple)</label>
+<select id="fieldSelect" multiple size="10"></select>
+</div>
+
+<div class="actions">
+
+<button class="btn btn-blue" onclick="loadFields()">🚀 Load Fields</button>
+
+<div class="toggle-switch">
+<label class="switch">
+  <input type="checkbox" id="writeBack" checked>
+  <span class="slider"></span>
+</label>
+<span class="toggle-label">🔄 Sync to SF</span>
+</div>
+
+<button class="btn btn-green" onclick="runAnalysis()">🔍 Analyze</button>
+
+<div id="errorBox" class="error-box"></div>
+
+</div>
+
+<!-- Results Table -->
+<table id="resultsTable" style="display:none;">
+<thead>
+<tr>
+<th class="check-col"></th>
+
+<th class="th-help">Object
+<span>Salesforce object being analyzed</span>
+</th>
+
+<th class="th-help">Field
+<span>Field API name inside the object</span>
+</th>
+
+<th class="th-help">Population
+<span>% of records where this field has data</span>
+</th>
+
+<th class="th-help">Freshness
+<span>How recently field values were updated</span>
+</th>
+
+<th class="th-help">Entropy
+<span>Data diversity. Higher = more unique values</span>
+</th>
+
+<th class="th-help">Volatility
+<span>How frequently field values change</span>
+</th>
+
+<th class="th-help">Health
+<span>Overall calculated health score</span>
+</th>
+
+<th class="th-help">Category
+<span>Risk classification based on health score</span>
+</th>
+
+<th class="th-help">Recommendation
+<span>High-level system suggestion</span>
+</th>
+
+<th class="th-help">Suggested Fix
+<span>Configuration action suggested by system</span>
+</th>
+
+<th>Fix</th>
+</tr>
+</thead>
+
+<tbody id="resultsBody"></tbody>
+</table>
+
+</div>
+
+<script>
+
+/* ---------- Load Fields ---------- */
+// function loadFields(){
+
+//     const obj=document.getElementById("objectInput").value;
+
+//     fetch(`/get-fields?object=${obj}`)
+//     .then(r=>r.json())
+//     .then(data=>{
+//         const sel=document.getElementById("fieldSelect");
+//         sel.innerHTML="";
+//         data.forEach(f=>{
+//             const opt=document.createElement("option");
+//             opt.value=f;
+//             opt.text=f;
+//             sel.appendChild(opt);
+//         })
+//     })
+// }
+
+function loadFields(){
+
+    const obj = document.getElementById("objectInput").value;
+    const errorBox = document.getElementById("errorBox");
+
+    errorBox.style.display = "none";
+    errorBox.innerText = "";
+
+    fetch(`/get-fields?object=${obj}`)
+    .then(async r => {
+
+        const data = await r.json();
+
+        if(!r.ok){
+            throw new Error(data.error || "Object not found");
+        }
+
+        return data;
+    })
+    .then(data => {
+
+        const sel = document.getElementById("fieldSelect");
+        sel.innerHTML = "";
+
+        data.forEach(f=>{
+            const opt=document.createElement("option");
+            opt.value=f;
+            opt.text=f;
+            sel.appendChild(opt);
+        });
+    })
+    .catch(err=>{
+        errorBox.style.display = "block";
+        errorBox.innerText = err.message;
+    });
+}
+
+
+/* ---------- Run Analysis ---------- */
+function runAnalysis(){
+
+    const obj=document.getElementById("objectInput").value;
+
+    const fields=[...document.getElementById("fieldSelect").selectedOptions]
+        .map(o=>o.value);
+
+    const writeBack=document.getElementById("writeBack").checked;
+
+    fetch("/analyze",{
+        method:"POST",
+        headers:{"Content-Type":"application/json"},
+        body:JSON.stringify({
+            object:obj,
+            fields:fields,
+            write_back:writeBack
+        })
+    })
+    .then(r=>r.json())
+    .then(data=>renderTable(data.results));
+}
+
+/* ---------- Render Table ---------- */
+function renderTable(rows){
+
+    const tbody=document.getElementById("resultsBody");
+    tbody.innerHTML="";
+
+    rows.forEach(r=>{
+
+        const catBadge = r.health_category==="Risky"
+            ? `<span class="badge-risky">Risky</span>`
+            : `<span class="badge-healthy">Healthy</span>`;
+
+        const tr=document.createElement("tr");
+
+        tr.innerHTML=`
+        <td><input type="checkbox"></td>
+        <td>${r.object_name}</td>
+        <td>${r.field_name}</td>
+        <td>${r.population_rate.toFixed(2)}</td>
+        <td>${r.freshness_score.toFixed(2)}</td>
+        <td>${r.entropy_score.toFixed(2)}</td>
+        <td>${r.volatility_score.toFixed(2)}</td>
+        <td>${r.field_health_score.toFixed(2)}</td>
+        <td>${catBadge}</td>
+        <td>${r.recommendation}</td>
+        <td>${r.suggested_fix}</td>
+        <td>
+            <a href="${r.fix_url}" target="_blank">
+                <button class="fix-btn">Fix</button>
+            </a>
+        </td>
+        `;
+
+        tbody.appendChild(tr);
+    });
+
+    document.getElementById("resultsTable").style.display="table";
+}
+
+</script>
+
+</body>
+</html>
