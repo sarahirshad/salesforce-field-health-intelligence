@@ -1,0 +1,50 @@
+object_name,field_name,population_rate,freshness_score,entropy_score,volatility_score,field_health_score,cluster_id,health_category,recommendation
+Account,AccountNumber,1.0,0.0,100.0,20.0,36.3,0,Healthy,Monitor
+Account,Active__c,1.0,0.0,0.0,20.0,16.3,1,Risky,Review business relevance
+Account,AnnualRevenue,1.0,4.875195007800312e-05,97.96,20.0,35.89,0,Healthy,Monitor
+Account,BillingAddress,1.0,0.0,100.0,20.0,36.3,0,Healthy,Monitor
+Account,BillingCity,1.0,0.0,100.0,20.0,36.3,0,Healthy,Monitor
+Account,BillingCountry,1.0,0.0,78.55,20.0,32.01,0,Healthy,Monitor
+Account,BillingCountryCode,1.0,0.0,46.9,20.0,25.68,1,Risky,Review business relevance
+Account,BillingPostalCode,1.0,0.0,100.0,20.0,36.3,0,Healthy,Monitor
+Account,BillingState,1.0,0.0,98.67,20.0,36.03,0,Healthy,Monitor
+Account,BillingStateCode,1.0,0.0,98.26,20.0,35.95,0,Healthy,Monitor
+Account,BillingStreet,1.0,0.0,100.0,20.0,36.3,0,Healthy,Monitor
+Account,CleanStatus,1.0,0.0,0.0,20.0,16.3,1,Risky,Review business relevance
+Account,CreatedById,1.0,0.0,46.34,20.0,25.57,1,Risky,Review business relevance
+Account,CreatedDate,1.0,0.012658227848101266,37.12,20.0,23.73,1,Risky,Review business relevance
+Account,CustomerPriority__c,1.0,0.0,96.56,20.0,35.61,0,Healthy,Monitor
+Account,Description,1.0,0.0,100.0,20.0,36.3,0,Healthy,Monitor
+Account,Fax,1.0,0.0,100.0,20.0,36.3,0,Healthy,Monitor
+Account,Id,1.0,0.0,100.0,20.0,36.3,0,Healthy,Monitor
+Account,Industry,1.0,0.0,95.5,20.0,35.4,0,Healthy,Monitor
+Account,IsDeleted,1.0,0.0,0.0,20.0,16.3,1,Risky,Review business relevance
+Account,LastModifiedById,1.0,0.0,46.34,20.0,25.57,1,Risky,Review business relevance
+Account,LastModifiedDate,1.0,0.012658227848101266,37.12,20.0,23.73,1,Risky,Review business relevance
+Account,LastReferencedDate,1.0,1.0,0.0,20.0,16.6,2,Dead,Standardize values (picklist / rules)
+Account,LastViewedDate,1.0,1.0,0.0,20.0,16.6,2,Dead,Standardize values (picklist / rules)
+Account,Name,1.0,0.0,100.0,20.0,36.3,0,Healthy,Monitor
+Account,NumberOfEmployees,1.0,4.875195007800312e-05,100.0,20.0,36.3,0,Healthy,Monitor
+Account,NumberofLocations__c,1.0,4.875195007800312e-05,97.66,20.0,35.83,0,Healthy,Monitor
+Account,OwnerId,1.0,0.0,46.34,20.0,25.57,1,Risky,Review business relevance
+Account,Ownership,1.0,0.0,69.14,20.0,30.13,0,Healthy,Monitor
+Account,Phone,1.0,0.0,100.0,20.0,36.3,0,Healthy,Monitor
+Account,PhotoUrl,1.0,0.0,100.0,20.0,36.3,0,Healthy,Monitor
+Account,Rating,1.0,0.0,98.21,20.0,35.94,0,Healthy,Monitor
+Account,SLAExpirationDate__c,1.0,-0.008333333333333333,94.57,20.0,35.21,0,Healthy,Monitor
+Account,SLASerialNumber__c,1.0,0.0,100.0,20.0,36.3,0,Healthy,Monitor
+Account,SLA__c,1.0,0.0,96.81,20.0,35.66,0,Healthy,Monitor
+Account,ShippingAddress,1.0,0.0,100.0,20.0,36.3,0,Healthy,Monitor
+Account,ShippingCity,1.0,0.0,100.0,20.0,36.3,0,Healthy,Monitor
+Account,ShippingCountry,1.0,0.0,100.0,20.0,36.3,0,Healthy,Monitor
+Account,ShippingCountryCode,1.0,0.0,100.0,20.0,36.3,0,Healthy,Monitor
+Account,ShippingPostalCode,1.0,0.0,100.0,20.0,36.3,0,Healthy,Monitor
+Account,ShippingState,1.0,0.0,0.0,20.0,16.3,1,Risky,Review business relevance
+Account,ShippingStateCode,1.0,0.0,0.0,20.0,16.3,1,Risky,Review business relevance
+Account,ShippingStreet,1.0,0.0,100.0,20.0,36.3,0,Healthy,Monitor
+Account,Sic,1.0,0.0,95.5,20.0,35.4,0,Healthy,Monitor
+Account,SystemModstamp,1.0,0.012658227848101266,37.12,20.0,23.73,1,Risky,Review business relevance
+Account,TickerSymbol,1.0,0.0,93.06,20.0,34.91,0,Healthy,Monitor
+Account,Type,1.0,0.0,94.57,20.0,35.21,0,Healthy,Monitor
+Account,UpsellOpportunity__c,1.0,0.0,94.32,20.0,35.16,0,Healthy,Monitor
+Account,Website,1.0,0.0,95.99,20.0,35.5,0,Healthy,Monitor

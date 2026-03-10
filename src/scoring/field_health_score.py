@@ -37,12 +37,21 @@ def calculate_field_health_score(
     # -----------------------------
     # Calculate final health score
     # -----------------------------
+    # df["field_health_score"] = (
+    #     df["population_rate"] * weights["population_rate"] +
+    #     df["freshness_score"] * weights["freshness_score"] +
+    #     df["entropy_score"] * weights["entropy_score"] +
+    #     (100 - df["volatility_score"]) * weights["volatility_score"]
+    # )
+
     df["field_health_score"] = (
-        df["population_rate"] * weights["population_rate"] +
-        df["freshness_score"] * weights["freshness_score"] +
-        df["entropy_score"] * weights["entropy_score"] +
-        (100 - df["volatility_score"]) * weights["volatility_score"]
-    )
+    df["population_rate"] * weights["population_rate"] +
+    (df["freshness_score"] / 100) * weights["freshness_score"] +
+    (df["entropy_score"] / 100) * weights["entropy_score"] +
+    ((100 - df["volatility_score"]) / 100) * weights["volatility_score"]
+)
+
+
 
     df["field_health_score"] = df["field_health_score"].round(2)
 

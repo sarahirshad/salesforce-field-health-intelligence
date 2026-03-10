@@ -29,6 +29,40 @@ def cluster_fields(field_health_df, n_clusters=3):
     field_health_df["cluster_id"] = kmeans.fit_predict(scaled_features)
 
     return field_health_df
+
+# def label_clusters(field_health_df):
+#     """
+#     Assigns business labels to clusters based on average health score
+#     """
+
+#     cluster_health = (
+#         field_health_df
+#         .groupby("cluster_id")["field_health_score"]
+#         .mean()
+#         .to_dict()
+#     )
+
+#     # Sort clusters by health
+#     sorted_clusters = sorted(
+#         cluster_health,
+#         key=cluster_health.get,
+#         reverse=True
+#     )
+
+#     label_map = {
+#         sorted_clusters[0]: "Healthy",
+#         sorted_clusters[1]: "Risky",
+#         sorted_clusters[2]: "Dead"
+#     }
+
+#     field_health_df["health_category"] = (
+#         field_health_df["cluster_id"]
+#         .map(label_map)
+#     )
+
+#     return field_health_df
+
+
 def label_clusters(field_health_df):
     """
     Assigns business labels to clusters based on average health score
@@ -41,7 +75,6 @@ def label_clusters(field_health_df):
         .to_dict()
     )
 
-    # Sort clusters by health
     sorted_clusters = sorted(
         cluster_health,
         key=cluster_health.get,
@@ -54,9 +87,8 @@ def label_clusters(field_health_df):
         sorted_clusters[2]: "Dead"
     }
 
-    field_health_df["health_category"] = (
-        field_health_df["cluster_id"]
-        .map(label_map)
+    field_health_df["cluster_label"] = (
+        field_health_df["cluster_id"].map(label_map)
     )
 
     return field_health_df

@@ -475,7 +475,7 @@ def run_from_ui(object_name, fields_list, write_back=False):
         if score < 40:
             return "Risky"
         elif score < 70:
-            return "Moderate"
+            return "Monitor"
         else:
             return "Healthy"
 
