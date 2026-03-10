@@ -79,25 +79,16 @@ input, select{
     background:linear-gradient(135deg,#1dbf73,#17a05d);
 }
 
+.btn-purple{
+    background:linear-gradient(135deg,#6f42c1,#9b6bff);
+}
+
 .btn:hover{
     transform:translateY(-1px);
     box-shadow:0 4px 12px rgba(0,0,0,0.15);
 }
 
 /* ---------- Toggle ---------- */
-
-.toggle{
-    display:flex;
-    align-items:center;
-    gap:10px;
-}
-
-.toggle input{
-    width:50px;
-    height:24px;
-}
-
-/* ---------- Premium Toggle ---------- */
 
 .toggle-switch{
     display:flex;
@@ -152,18 +143,12 @@ input, select{
     transform:translateX(26px);
 }
 
-.toggle-label{
-    font-size:14px;
-}
-
 /* ---------- Table ---------- */
 
 table{
     width:100%;
     border-collapse:collapse;
     margin-top:30px;
-    overflow:visible;
-    border-radius:10px;
 }
 
 thead{
@@ -213,44 +198,24 @@ tbody tr:nth-child(even){
     margin-top:15px;
     display:none;
     font-weight:600;
-    border-left:6px solid #ff4d4d;
-    box-shadow:0 4px 10px rgba(0,0,0,0.08);
 }
 
-/* ---------- Tooltip Help Icons ---------- */
+/* ---------- Pipeline Section ---------- */
 
-/* ---------- FIXED TOOLTIP HELP ---------- */
-
-.th-help{
-    position:relative;
-    cursor:help;
-    white-space:nowrap;
+.pipeline-box{
+    margin-top:30px;
+    padding:20px;
+    border-radius:10px;
+    background:#f4f7ff;
+    border:1px solid #d9e2ff;
 }
 
-.th-help span{
-    display:none;
-    position:absolute;
-    top:-45px;           /* show ABOVE column header */
-    left:50%;
-    transform:translateX(-50%);
-    background:#0b2d5c;
-    color:#fff;
-    padding:8px 12px;
-    border-radius:6px;
-    font-size:12px;
-    width:max-content;
-    max-width:220px;
-    white-space:normal;
-    z-index:9999;        /* VERY IMPORTANT */
-    box-shadow:0 4px 10px rgba(0,0,0,0.2);
-}
-
-.th-help:hover span{
+.download-links a{
     display:block;
-}
-
-.check-col{
-    width:40px;
+    margin-top:6px;
+    color:#1b6bff;
+    font-weight:600;
+    text-decoration:none;
 }
 
 </style>
@@ -280,10 +245,10 @@ tbody tr:nth-child(even){
 
 <div class="toggle-switch">
 <label class="switch">
-  <input type="checkbox" id="writeBack" checked>
-  <span class="slider"></span>
+<input type="checkbox" id="writeBack" checked>
+<span class="slider"></span>
 </label>
-<span class="toggle-label">🔄 Sync to SF</span>
+<span>Sync to SF</span>
 </div>
 
 <button class="btn btn-green" onclick="runAnalysis()">🔍 Analyze</button>
@@ -292,53 +257,59 @@ tbody tr:nth-child(even){
 
 </div>
 
+
+<!-- Pipeline Runner -->
+
+<div class="pipeline-box">
+
+<h3>🚀 Run Full Field Health Pipeline</h3>
+
+<div class="toggle-switch">
+<label class="switch">
+<input type="checkbox" id="pipelineWriteBack" checked>
+<span class="slider"></span>
+</label>
+<span>Write Pipeline Results to Salesforce</span>
+</div>
+
+<br>
+
+<button class="btn btn-purple" onclick="runPipeline()">
+Run Full Pipeline
+</button>
+
+<div id="pipelineStatus" style="margin-top:10px;font-weight:600;"></div>
+
+<div id="downloadSection" class="download-links" style="display:none">
+
+<h4>Download Results</h4>
+
+<a id="csvDownload" target="_blank">Download CSV</a>
+<a id="excelDownload" target="_blank">Download Excel</a>
+
+</div>
+
+</div>
+
+
 <!-- Results Table -->
+
 <table id="resultsTable" style="display:none;">
 <thead>
 <tr>
-<th class="check-col"></th>
 
-<th class="th-help">Object
-<span>Salesforce object being analyzed</span>
-</th>
-
-<th class="th-help">Field
-<span>Field API name inside the object</span>
-</th>
-
-<th class="th-help">Population
-<span>% of records where this field has data</span>
-</th>
-
-<th class="th-help">Freshness
-<span>How recently field values were updated</span>
-</th>
-
-<th class="th-help">Entropy
-<span>Data diversity. Higher = more unique values</span>
-</th>
-
-<th class="th-help">Volatility
-<span>How frequently field values change</span>
-</th>
-
-<th class="th-help">Health
-<span>Overall calculated health score</span>
-</th>
-
-<th class="th-help">Category
-<span>Risk classification based on health score</span>
-</th>
-
-<th class="th-help">Recommendation
-<span>High-level system suggestion</span>
-</th>
-
-<th class="th-help">Suggested Fix
-<span>Configuration action suggested by system</span>
-</th>
-
+<th>Object</th>
+<th>Field</th>
+<th>Population</th>
+<th>Freshness</th>
+<th>Entropy</th>
+<th>Volatility</th>
+<th>Health</th>
+<th>Category</th>
+<th>Recommendation</th>
+<th>Suggested Fix</th>
 <th>Fix</th>
+
 </tr>
 </thead>
 
@@ -347,125 +318,177 @@ tbody tr:nth-child(even){
 
 </div>
 
+
 <script>
 
 /* ---------- Load Fields ---------- */
-// function loadFields(){
-
-//     const obj=document.getElementById("objectInput").value;
-
-//     fetch(`/get-fields?object=${obj}`)
-//     .then(r=>r.json())
-//     .then(data=>{
-//         const sel=document.getElementById("fieldSelect");
-//         sel.innerHTML="";
-//         data.forEach(f=>{
-//             const opt=document.createElement("option");
-//             opt.value=f;
-//             opt.text=f;
-//             sel.appendChild(opt);
-//         })
-//     })
-// }
 
 function loadFields(){
 
-    const obj = document.getElementById("objectInput").value;
-    const errorBox = document.getElementById("errorBox");
+const obj=document.getElementById("objectInput").value;
+const errorBox=document.getElementById("errorBox");
 
-    errorBox.style.display = "none";
-    errorBox.innerText = "";
+errorBox.style.display="none";
 
-    fetch(`/get-fields?object=${obj}`)
-    .then(async r => {
+fetch(`/get-fields?object=${obj}`)
+.then(async r=>{
 
-        const data = await r.json();
+const data=await r.json();
 
-        if(!r.ok){
-            throw new Error(data.error || "Object not found");
-        }
+if(!r.ok){
+throw new Error(data.error);
+}
 
-        return data;
-    })
-    .then(data => {
+return data;
 
-        const sel = document.getElementById("fieldSelect");
-        sel.innerHTML = "";
+})
+.then(data=>{
 
-        data.forEach(f=>{
-            const opt=document.createElement("option");
-            opt.value=f;
-            opt.text=f;
-            sel.appendChild(opt);
-        });
-    })
-    .catch(err=>{
-        errorBox.style.display = "block";
-        errorBox.innerText = err.message;
-    });
+const sel=document.getElementById("fieldSelect");
+sel.innerHTML="";
+
+data.forEach(f=>{
+
+const opt=document.createElement("option");
+opt.value=f;
+opt.text=f;
+
+sel.appendChild(opt);
+
+});
+
+})
+.catch(err=>{
+
+errorBox.style.display="block";
+errorBox.innerText=err.message;
+
+});
+
 }
 
 
 /* ---------- Run Analysis ---------- */
+
 function runAnalysis(){
 
-    const obj=document.getElementById("objectInput").value;
+const obj=document.getElementById("objectInput").value;
 
-    const fields=[...document.getElementById("fieldSelect").selectedOptions]
-        .map(o=>o.value);
+const fields=[...document.getElementById("fieldSelect").selectedOptions]
+.map(o=>o.value);
 
-    const writeBack=document.getElementById("writeBack").checked;
+const writeBack=document.getElementById("writeBack").checked;
 
-    fetch("/analyze",{
-        method:"POST",
-        headers:{"Content-Type":"application/json"},
-        body:JSON.stringify({
-            object:obj,
-            fields:fields,
-            write_back:writeBack
-        })
-    })
-    .then(r=>r.json())
-    .then(data=>renderTable(data.results));
+fetch("/analyze",{
+
+method:"POST",
+
+headers:{
+"Content-Type":"application/json"
+},
+
+body:JSON.stringify({
+
+object:obj,
+fields:fields,
+write_back:writeBack
+
+})
+
+})
+
+.then(r=>r.json())
+
+.then(data=>renderTable(data.results));
+
 }
 
+
 /* ---------- Render Table ---------- */
+
 function renderTable(rows){
 
-    const tbody=document.getElementById("resultsBody");
-    tbody.innerHTML="";
+const tbody=document.getElementById("resultsBody");
 
-    rows.forEach(r=>{
+tbody.innerHTML="";
 
-        const catBadge = r.health_category==="Risky"
-            ? `<span class="badge-risky">Risky</span>`
-            : `<span class="badge-healthy">Healthy</span>`;
+rows.forEach(r=>{
 
-        const tr=document.createElement("tr");
+const catBadge = r.health_category==="Risky"
+? `<span class="badge-risky">Risky</span>`
+: `<span class="badge-healthy">Healthy</span>`;
 
-        tr.innerHTML=`
-        <td><input type="checkbox"></td>
-        <td>${r.object_name}</td>
-        <td>${r.field_name}</td>
-        <td>${r.population_rate.toFixed(2)}</td>
-        <td>${r.freshness_score.toFixed(2)}</td>
-        <td>${r.entropy_score.toFixed(2)}</td>
-        <td>${r.volatility_score.toFixed(2)}</td>
-        <td>${r.field_health_score.toFixed(2)}</td>
-        <td>${catBadge}</td>
-        <td>${r.recommendation}</td>
-        <td>${r.suggested_fix}</td>
-        <td>
-            <a href="${r.fix_url}" target="_blank">
-                <button class="fix-btn">Fix</button>
-            </a>
-        </td>
-        `;
+const tr=document.createElement("tr");
 
-        tbody.appendChild(tr);
-    });
+tr.innerHTML=`
 
-    document.getElementById("resultsTable").style.display="table";
+<td>${r.object_name}</td>
+<td>${r.field_name}</td>
+<td>${r.population_rate.toFixed(2)}</td>
+<td>${r.freshness_score.toFixed(2)}</td>
+<td>${r.entropy_score.toFixed(2)}</td>
+<td>${r.volatility_score.toFixed(2)}</td>
+<td>${r.field_health_score.toFixed(2)}</td>
+<td>${catBadge}</td>
+<td>${r.recommendation}</td>
+<td>${r.suggested_fix}</td>
+
+<td>
+<a href="${r.fix_url}" target="_blank">
+<button class="fix-btn">Fix</button>
+</a>
+</td>
+
+`;
+
+tbody.appendChild(tr);
+
+});
+
+document.getElementById("resultsTable").style.display="table";
+
+}
+
+
+/* ---------- Run Pipeline ---------- */
+
+async function runPipeline(){
+
+const writeBack=document.getElementById("pipelineWriteBack").checked;
+
+document.getElementById("pipelineStatus").innerHTML="Running pipeline...";
+
+const res=await fetch("/run-pipeline",{
+
+method:"POST",
+
+headers:{
+"Content-Type":"application/json"
+},
+
+body:JSON.stringify({
+write_back:writeBack
+})
+
+});
+
+const data=await res.json();
+
+if(data.error){
+
+document.getElementById("pipelineStatus").innerHTML="Error: "+data.error;
+return;
+
+}
+
+document.getElementById("pipelineStatus").innerHTML="Pipeline completed successfully.";
+
+document.getElementById("downloadSection").style.display="block";
+
+document.getElementById("csvDownload").href="/download?path="+data.csv_file;
+
+document.getElementById("excelDownload").href="/download?path="+data.excel_file;
+
 }
 
 </script>

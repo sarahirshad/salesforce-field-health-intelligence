@@ -117,7 +117,7 @@ def get_all_objects():
 # -----------------------------------------
 # Step 2: Main Pipeline
 # -----------------------------------------
-def run_daily_pipeline():
+def run_daily_pipeline(write_back=False):
 
     print("🚀 Starting ProTechDebt Daily Pipeline")
 
@@ -201,12 +201,15 @@ def run_daily_pipeline():
     # -------------------------------
     # LOAD → SALESFORCE
     # -------------------------------
-    write_field_health_to_salesforce(field_health_360)
+    # write_field_health_to_salesforce(field_health_360)
+    if write_back:
+        write_field_health_to_salesforce(field_health_360)
 
     print("🔥 ProTechDebt Daily Pipeline Completed")
+
+    return csv_path, excel_path
 
 
 if __name__ == "__main__":
     # run_daily_pipeline(max_objects=10)
     run_daily_pipeline()
-

@@ -1,0 +1,132 @@
+object_name,field_name,population_rate,freshness_score,entropy_score,volatility_score,field_health_score,cluster_id,health_category,recommendation
+Account,AccountNumber,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Account,Active__c,1.0,0.0,0.0,20.0,45.0,1,Monitor,Standardize values (picklist / rules)
+Account,AnnualRevenue,1.0,4.8725819811918335e-05,97.96,20.0,69.49,0,Monitor,Monitor
+Account,BillingAddress,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Account,BillingCity,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Account,BillingCountry,1.0,0.0,78.55,20.0,64.64,0,Monitor,Monitor
+Account,BillingCountryCode,1.0,0.0,46.9,20.0,56.72,1,Monitor,Monitor
+Account,BillingPostalCode,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Account,BillingState,1.0,0.0,98.67,20.0,69.67,0,Monitor,Monitor
+Account,BillingStateCode,1.0,0.0,98.26,20.0,69.56,0,Monitor,Monitor
+Account,BillingStreet,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Account,CleanStatus,1.0,0.0,0.0,20.0,45.0,1,Monitor,Standardize values (picklist / rules)
+Account,CreatedById,1.0,0.0,46.34,20.0,56.58,1,Monitor,Monitor
+Account,CreatedDate,1.0,0.011111111111111112,37.12,20.0,54.28,1,Monitor,Monitor
+Account,CustomerPriority__c,1.0,0.0,96.56,20.0,69.14,0,Monitor,Monitor
+Account,Description,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Account,Fax,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Account,Id,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Account,Industry,1.0,0.0,95.5,20.0,68.88,0,Monitor,Monitor
+Account,IsDeleted,1.0,0.0,0.0,20.0,45.0,1,Monitor,Standardize values (picklist / rules)
+Account,LastModifiedById,1.0,0.0,46.34,20.0,56.58,1,Monitor,Monitor
+Account,LastModifiedDate,1.0,0.011111111111111112,37.12,20.0,54.28,1,Monitor,Monitor
+Account,LastReferencedDate,1.0,1.0,0.0,20.0,45.25,2,Monitor,Standardize values (picklist / rules)
+Account,LastViewedDate,1.0,1.0,0.0,20.0,45.25,2,Monitor,Standardize values (picklist / rules)
+Account,Name,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Account,NumberOfEmployees,1.0,4.8725819811918335e-05,100.0,20.0,70.0,0,Healthy,Monitor
+Account,NumberofLocations__c,1.0,4.8725819811918335e-05,97.66,20.0,69.42,0,Monitor,Monitor
+Account,OwnerId,1.0,0.0,46.34,20.0,56.58,1,Monitor,Monitor
+Account,Ownership,1.0,0.0,69.14,20.0,62.28,0,Monitor,Monitor
+Account,Phone,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Account,PhotoUrl,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Account,Rating,1.0,0.0,98.21,20.0,69.55,0,Monitor,Monitor
+Account,SLAExpirationDate__c,1.0,-0.009174311926605505,94.57,20.0,68.64,0,Monitor,Monitor
+Account,SLASerialNumber__c,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Account,SLA__c,1.0,0.0,96.81,20.0,69.2,0,Monitor,Monitor
+Account,ShippingAddress,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Account,ShippingCity,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Account,ShippingCountry,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Account,ShippingCountryCode,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Account,ShippingPostalCode,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Account,ShippingState,1.0,0.0,0.0,20.0,45.0,1,Monitor,Standardize values (picklist / rules)
+Account,ShippingStateCode,1.0,0.0,0.0,20.0,45.0,1,Monitor,Standardize values (picklist / rules)
+Account,ShippingStreet,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Account,Sic,1.0,0.0,95.5,20.0,68.88,0,Monitor,Monitor
+Account,SystemModstamp,1.0,0.011111111111111112,37.12,20.0,54.28,1,Monitor,Monitor
+Account,TickerSymbol,1.0,0.0,93.06,20.0,68.26,0,Monitor,Monitor
+Account,Type,1.0,0.0,94.57,20.0,68.64,0,Monitor,Monitor
+Account,UpsellOpportunity__c,1.0,0.0,94.32,20.0,68.58,0,Monitor,Monitor
+Account,Website,1.0,0.0,95.99,20.0,69.0,0,Monitor,Monitor
+Contact,AccountId,1.0,0.0,95.45,20.0,68.86,0,Monitor,Monitor
+Contact,AssistantName,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Contact,AssistantPhone,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Contact,Birthdate,1.0,5.2325885615614045e-05,100.0,20.0,70.0,0,Healthy,Monitor
+Contact,CleanStatus,1.0,0.0,0.0,20.0,45.0,1,Monitor,Standardize values (picklist / rules)
+Contact,CreatedById,1.0,0.0,27.62,20.0,51.9,1,Monitor,Standardize values (picklist / rules)
+Contact,CreatedDate,1.0,0.011111111111111112,27.62,20.0,51.91,1,Monitor,Standardize values (picklist / rules)
+Contact,Department,1.0,0.0,91.86,20.0,67.96,0,Monitor,Monitor
+Contact,Email,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Contact,Fax,1.0,0.0,94.71,20.0,68.68,0,Monitor,Monitor
+Contact,FirstName,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Contact,Id,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Contact,IsDeleted,1.0,0.0,0.0,20.0,45.0,1,Monitor,Standardize values (picklist / rules)
+Contact,IsEmailBounced,1.0,0.0,0.0,20.0,45.0,1,Monitor,Standardize values (picklist / rules)
+Contact,IsPriorityRecord,1.0,0.0,0.0,20.0,45.0,1,Monitor,Standardize values (picklist / rules)
+Contact,Languages__c,1.0,0.0,32.28,20.0,53.07,1,Monitor,Monitor
+Contact,LastModifiedById,1.0,0.0,27.62,20.0,51.9,1,Monitor,Standardize values (picklist / rules)
+Contact,LastModifiedDate,1.0,0.011111111111111112,27.62,20.0,51.91,1,Monitor,Standardize values (picklist / rules)
+Contact,LastName,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Contact,LastReferencedDate,1.0,0.030303030303030304,0.0,20.0,45.01,1,Monitor,Standardize values (picklist / rules)
+Contact,LastViewedDate,1.0,0.030303030303030304,0.0,20.0,45.01,1,Monitor,Standardize values (picklist / rules)
+Contact,LeadSource,1.0,0.0,86.08,20.0,66.52,0,Monitor,Monitor
+Contact,Level__c,1.0,0.0,77.04,20.0,64.26,0,Monitor,Monitor
+Contact,MailingAddress,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Contact,MailingCity,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Contact,MailingCountry,1.0,0.0,94.64,20.0,68.66,0,Monitor,Monitor
+Contact,MailingCountryCode,1.0,0.0,81.13,20.0,65.28,0,Monitor,Monitor
+Contact,MailingPostalCode,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Contact,MailingState,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Contact,MailingStateCode,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Contact,MailingStreet,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Contact,MobilePhone,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Contact,Name,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Contact,OtherAddress,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Contact,OtherCity,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Contact,OtherCountry,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Contact,OtherCountryCode,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Contact,OtherPhone,1.0,0.0,0.0,20.0,45.0,1,Monitor,Standardize values (picklist / rules)
+Contact,OtherPostalCode,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Contact,OtherState,1.0,0.0,0.0,20.0,45.0,1,Monitor,Standardize values (picklist / rules)
+Contact,OtherStateCode,1.0,0.0,0.0,20.0,45.0,1,Monitor,Standardize values (picklist / rules)
+Contact,OtherStreet,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Contact,OwnerId,1.0,0.0,27.62,20.0,51.9,1,Monitor,Standardize values (picklist / rules)
+Contact,Phone,1.0,0.0,94.84,20.0,68.71,0,Monitor,Monitor
+Contact,PhotoUrl,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Contact,Salutation,1.0,0.0,77.08,20.0,64.27,0,Monitor,Monitor
+Contact,SystemModstamp,1.0,0.011111111111111112,27.62,20.0,51.91,1,Monitor,Standardize values (picklist / rules)
+Contact,Title,1.0,0.0,97.85,20.0,69.46,0,Monitor,Monitor
+Opportunity,AccountId,1.0,0.0,88.01,20.0,67.0,0,Monitor,Monitor
+Opportunity,Amount,1.0,4.8725819811918335e-05,97.0,20.0,69.25,0,Monitor,Monitor
+Opportunity,CloseDate,1.0,0.01020408163265306,99.65,20.0,69.92,0,Monitor,Monitor
+Opportunity,CreatedById,1.0,0.0,0.0,20.0,45.0,1,Monitor,Standardize values (picklist / rules)
+Opportunity,CreatedDate,1.0,0.01020408163265306,0.0,20.0,45.0,1,Monitor,Standardize values (picklist / rules)
+Opportunity,CurrentGenerators__c,1.0,0.0,90.91,20.0,67.73,0,Monitor,Monitor
+Opportunity,DeliveryInstallationStatus__c,1.0,0.0,99.83,20.0,69.96,0,Monitor,Monitor
+Opportunity,ExpectedRevenue,1.0,4.8725819811918335e-05,98.54,20.0,69.64,0,Monitor,Monitor
+Opportunity,Fiscal,1.0,0.0002465483234714004,93.83,20.0,68.46,0,Monitor,Monitor
+Opportunity,FiscalQuarter,1.0,4.8725819811918335e-05,93.83,20.0,68.46,0,Monitor,Monitor
+Opportunity,FiscalYear,1.0,4.8725819811918335e-05,0.0,20.0,45.0,1,Monitor,Standardize values (picklist / rules)
+Opportunity,ForecastCategory,1.0,0.0,98.12,20.0,69.53,0,Monitor,Monitor
+Opportunity,ForecastCategoryName,1.0,0.0,98.12,20.0,69.53,0,Monitor,Monitor
+Opportunity,HasOpenActivity,1.0,0.0,0.0,20.0,45.0,1,Monitor,Standardize values (picklist / rules)
+Opportunity,HasOpportunityLineItem,1.0,0.0,0.0,20.0,45.0,1,Monitor,Standardize values (picklist / rules)
+Opportunity,HasOverdueTask,1.0,0.0,0.0,20.0,45.0,1,Monitor,Standardize values (picklist / rules)
+Opportunity,Id,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Opportunity,IsClosed,1.0,4.8725819811918335e-05,98.12,20.0,69.53,0,Monitor,Monitor
+Opportunity,IsDeleted,1.0,0.0,0.0,20.0,45.0,1,Monitor,Standardize values (picklist / rules)
+Opportunity,IsPrivate,1.0,0.0,0.0,20.0,45.0,1,Monitor,Standardize values (picklist / rules)
+Opportunity,IsWon,1.0,4.8725819811918335e-05,98.12,20.0,69.53,0,Monitor,Monitor
+Opportunity,LastModifiedById,1.0,0.0,0.0,20.0,45.0,1,Monitor,Standardize values (picklist / rules)
+Opportunity,LastModifiedDate,1.0,0.01020408163265306,0.0,20.0,45.0,1,Monitor,Standardize values (picklist / rules)
+Opportunity,LeadSource,1.0,0.0,86.33,20.0,66.58,0,Monitor,Monitor
+Opportunity,MainCompetitors__c,1.0,0.0,92.9,20.0,68.22,0,Monitor,Monitor
+Opportunity,Name,1.0,0.0,98.25,20.0,69.56,0,Monitor,Monitor
+Opportunity,OrderNumber__c,1.0,0.0,100.0,20.0,70.0,0,Healthy,Monitor
+Opportunity,OwnerId,1.0,0.0,0.0,20.0,45.0,1,Monitor,Standardize values (picklist / rules)
+Opportunity,Probability,1.0,4.8725819811918335e-05,70.72,20.0,62.68,0,Monitor,Monitor
+Opportunity,PushCount,1.0,0.0,0.0,20.0,45.0,1,Monitor,Standardize values (picklist / rules)
+Opportunity,StageName,1.0,0.0,68.96,20.0,62.24,0,Monitor,Monitor
+Opportunity,SystemModstamp,1.0,0.01020408163265306,0.0,20.0,45.0,1,Monitor,Standardize values (picklist / rules)
+Opportunity,TrackingNumber__c,1.0,0.0,99.11,20.0,69.78,0,Monitor,Monitor
+Opportunity,Type,1.0,0.0,66.23,20.0,61.56,0,Monitor,Monitor
