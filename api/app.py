@@ -29,15 +29,21 @@ SF_BASE_URL = os.getenv("SF_BASE_URL")
 if not SF_BASE_URL:
     print("⚠️ WARNING: SF_BASE_URL not set in environment")
 
+
 # ------------------------------------------------------
 # Helper: Build Salesforce Fix URL
 # ------------------------------------------------------
 def build_fix_url(object_name, field_name):
+
+    if not SF_BASE_URL:
+        return "#"
+
     return (
         f"{SF_BASE_URL}/lightning/setup/ObjectManager/"
         f"{object_name}/FieldsAndRelationships/"
         f"{field_name}/view"
     )
+
 
 # ------------------------------------------------------
 # Home Page
@@ -46,17 +52,20 @@ def build_fix_url(object_name, field_name):
 def index():
     return render_template("index.html")
 
+
 # ------------------------------------------------------
 # Fetch Fields for Object
 # ------------------------------------------------------
 @app.route("/get-fields")
 def get_fields():
+
     object_name = request.args.get("object")
 
     if not object_name:
         return jsonify({"error": "Please enter an Object API Name"}), 400
 
     try:
+
         print(f"🔍 Fetching fields for object: {object_name}")
 
         fields = get_object_fields(object_name)
@@ -75,11 +84,13 @@ def get_fields():
         return jsonify(field_names)
 
     except Exception as e:
-        print("❌ Object not found:", str(e))
+
+        print("❌ Object fetch error:", str(e))
 
         return jsonify({
             "error": f"🚫 Object '{object_name}' does not exist in your Salesforce org"
         }), 404
+
 
 # ------------------------------------------------------
 # Analyze Fields (Single Field Health)
@@ -87,20 +98,24 @@ def get_fields():
 @app.route("/analyze", methods=["POST"])
 def analyze():
 
-    data = request.json
-
-    object_name = data.get("object")
-    fields = data.get("fields", [])
-    write_back = data.get("write_back", False)
-
-    if not object_name or not fields:
-        return jsonify({"error": "Object and fields required"}), 400
-
     try:
+
+        data = request.json
+
+        object_name = data.get("object")
+        fields = data.get("fields", [])
+        write_back = data.get("write_back", False)
+
+        if not object_name:
+            return jsonify({"error": "Object name is required"}), 400
+
+        if not fields:
+            return jsonify({"error": "Please select at least one field"}), 400
+
         print("🚀 Running Field Health")
         print("Object:", object_name)
         print("Fields:", fields)
-        print("Write back to Salesforce:", write_back)
+        print("Write back:", write_back)
 
         df = run_from_ui(object_name, fields, write_back)
 
@@ -110,7 +125,7 @@ def analyze():
         results = df.to_dict(orient="records")
 
         # -------------------------------------------------
-        # Category Driven Suggested Fix Intelligence
+        # Suggested Fix Intelligence
         # -------------------------------------------------
         for r in results:
 
@@ -120,7 +135,7 @@ def analyze():
             if category == "healthy":
                 fixes.append("No action required — monitor usage trends")
 
-            elif category == "risky":
+            elif category in ["risky", "monitor"]:
 
                 if r.get("population_rate", 1) < 0.6:
                     fixes.append(
@@ -129,17 +144,17 @@ def analyze():
 
                 if r.get("freshness_score", 100) < 40:
                     fixes.append(
-                        "Create Flow/Workflow to auto-update this field"
+                        "Create Flow or automation to update this field regularly"
                     )
 
                 if r.get("entropy_score", 0) > 80:
                     fixes.append(
-                        "Standardize values or convert to Picklist"
+                        "Standardize values or convert field to Picklist"
                     )
 
                 if r.get("volatility_score", 0) > 30:
                     fixes.append(
-                        "Restrict frequent updates using validation rule"
+                        "Restrict frequent updates using validation rules"
                     )
 
             if not fixes:
@@ -151,15 +166,18 @@ def analyze():
         # Add Salesforce Fix URLs
         # -------------------------------------------------
         for r in results:
+
             r["fix_url"] = build_fix_url(
-                r["object_name"],
-                r["field_name"]
+                r.get("object_name"),
+                r.get("field_name")
             )
 
         return jsonify({"results": results})
 
     except Exception as e:
+
         print("❌ Analyze error:", str(e))
+
         return jsonify({"error": str(e)}), 500
 
 
@@ -169,13 +187,20 @@ def analyze():
 @app.route("/run-pipeline", methods=["POST"])
 def run_pipeline():
 
-    data = request.json
-    write_back = data.get("write_back", False)
-
     try:
-        print("🚀 Running Full Field Health Pipeline")
 
-        csv_path, excel_path = run_daily_pipeline(write_back=write_back)
+        data = request.json or {}
+        write_back = data.get("write_back", False)
+
+        print("🚀 Running Full Field Health Pipeline")
+        print("Write back:", write_back)
+
+        result = run_daily_pipeline(write_back=write_back)
+
+        if not result:
+            raise Exception("Pipeline returned no result")
+
+        csv_path, excel_path = result
 
         return jsonify({
             "status": "success",
@@ -184,26 +209,17 @@ def run_pipeline():
         })
 
     except Exception as e:
+
         print("❌ Pipeline error:", str(e))
-        return jsonify({"error": str(e)}), 500
+
+        return jsonify({
+            "error": str(e)
+        }), 500
 
 
 # ------------------------------------------------------
 # 📥 Download Generated Files
 # ------------------------------------------------------
-# @app.route("/download")
-# def download():
-
-#     file_path = request.args.get("path")
-
-#     if not file_path:
-#         return jsonify({"error": "File path required"}), 400
-
-#     if not os.path.exists(file_path):
-#         return jsonify({"error": "File not found"}), 404
-
-#     return send_file(file_path, as_attachment=True)
-
 @app.route("/download")
 def download():
 
@@ -212,7 +228,6 @@ def download():
     if not file_path:
         return jsonify({"error": "File path required"}), 400
 
-    # Convert to absolute path from project root
     project_root = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
     abs_path = os.path.join(project_root, file_path)
 

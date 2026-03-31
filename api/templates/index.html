@@ -9,213 +9,271 @@
 /* ---------- Base Layout ---------- */
 
 body{
-    font-family:"Segoe UI",Arial,sans-serif;
-    background:#f4f7fb;
+font-family:"Segoe UI",Arial,sans-serif;
+background:#f4f7fb;
 }
 
 .container{
-    max-width:1200px;
-    margin:40px auto;
-    background:white;
-    padding:30px;
-    border-radius:12px;
-    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+max-width:1200px;
+margin:40px auto;
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 8px 25px rgba(0,0,0,0.08);
 }
 
 h1{
-    text-align:center;
-    color:#0b2d5c;
-    margin-bottom:30px;
+text-align:center;
+color:#0b2d5c;
+}
+
+/* ---------- Mode Tabs ---------- */
+
+.mode-tabs{
+display:flex;
+justify-content:center;
+gap:20px;
+margin:25px 0;
+}
+
+.mode-btn{
+padding:10px 22px;
+border:none;
+border-radius:25px;
+background:#e5e9f5;
+font-weight:600;
+cursor:pointer;
+}
+
+.mode-btn.active{
+background:#1b6bff;
+color:white;
 }
 
 /* ---------- Cards ---------- */
 
 .card{
-    background:#f9fbff;
-    padding:20px;
-    border-radius:10px;
-    border:1px solid #dde6f3;
-    margin-bottom:20px;
+background:#f9fbff;
+padding:20px;
+border-radius:10px;
+border:1px solid #dde6f3;
+margin-bottom:20px;
 }
 
 label{
-    font-weight:600;
-    display:block;
-    margin-bottom:6px;
+font-weight:600;
 }
 
 input, select{
-    width:100%;
-    padding:10px;
-    border-radius:8px;
-    border:1px solid #cfd8e6;
+width:100%;
+padding:10px;
+border-radius:8px;
+border:1px solid #cfd8e6;
 }
 
 /* ---------- Buttons ---------- */
 
 .actions{
-    display:flex;
-    justify-content:center;
-    gap:20px;
-    align-items:center;
-    margin-top:20px;
+display:flex;
+justify-content:center;
+gap:20px;
+align-items:center;
+margin-top:20px;
 }
 
 .btn{
-    padding:12px 28px;
-    border:none;
-    border-radius:25px;
-    font-size:15px;
-    cursor:pointer;
-    color:white;
-    transition:0.2s;
+padding:12px 28px;
+border:none;
+border-radius:25px;
+font-size:15px;
+cursor:pointer;
+color:white;
 }
 
 .btn-blue{
-    background:linear-gradient(135deg,#1b6bff,#4fa3ff);
+background:linear-gradient(135deg,#1b6bff,#4fa3ff);
 }
 
 .btn-green{
-    background:linear-gradient(135deg,#1dbf73,#17a05d);
+background:linear-gradient(135deg,#1dbf73,#17a05d);
 }
 
 .btn-purple{
-    background:linear-gradient(135deg,#6f42c1,#9b6bff);
-}
-
-.btn:hover{
-    transform:translateY(-1px);
-    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+background:linear-gradient(135deg,#6f42c1,#9b6bff);
 }
 
 /* ---------- Toggle ---------- */
 
 .toggle-switch{
-    display:flex;
-    align-items:center;
-    gap:12px;
-    font-weight:600;
-    color:#0b2d5c;
+display:flex;
+align-items:center;
+gap:12px;
+font-weight:600;
 }
 
 .switch{
-    position:relative;
-    display:inline-block;
-    width:54px;
-    height:26px;
+position:relative;
+display:inline-block;
+width:54px;
+height:26px;
 }
 
 .switch input{
-    opacity:0;
-    width:0;
-    height:0;
+opacity:0;
+width:0;
+height:0;
 }
 
 .slider{
-    position:absolute;
-    cursor:pointer;
-    top:0;
-    left:0;
-    right:0;
-    bottom:0;
-    background:#cfd8e6;
-    border-radius:34px;
-    transition:0.3s;
+position:absolute;
+cursor:pointer;
+top:0;
+left:0;
+right:0;
+bottom:0;
+background:#cfd8e6;
+border-radius:34px;
 }
 
 .slider:before{
-    position:absolute;
-    content:"";
-    height:20px;
-    width:20px;
-    left:3px;
-    bottom:3px;
-    background:white;
-    border-radius:50%;
-    transition:0.3s;
+position:absolute;
+content:"";
+height:20px;
+width:20px;
+left:3px;
+bottom:3px;
+background:white;
+border-radius:50%;
+transition:0.3s;
 }
 
 .switch input:checked + .slider{
-    background:linear-gradient(135deg,#1b6bff,#4fa3ff);
+background:#1b6bff;
 }
 
 .switch input:checked + .slider:before{
-    transform:translateX(26px);
+transform:translateX(26px);
 }
 
 /* ---------- Table ---------- */
 
 table{
-    width:100%;
-    border-collapse:collapse;
-    margin-top:30px;
+width:100%;
+border-collapse:collapse;
+margin-top:30px;
 }
 
 thead{
-    background:#1b6bff;
-    color:white;
+background:#1b6bff;
+color:white;
 }
 
 th,td{
-    padding:12px;
-    text-align:center;
+padding:12px;
+text-align:center;
 }
 
 tbody tr:nth-child(even){
-    background:#f5f8ff;
+background:#f5f8ff;
 }
 
 .badge-risky{
-    background:#ffe2e2;
-    color:#d60000;
-    padding:6px 12px;
-    border-radius:15px;
-    font-weight:600;
+background:#ffe2e2;
+color:#d60000;
+padding:6px 12px;
+border-radius:15px;
 }
 
 .badge-healthy{
-    background:#d4f7e6;
-    color:#0f8a52;
-    padding:6px 12px;
-    border-radius:15px;
-    font-weight:600;
+background:#d4f7e6;
+color:#0f8a52;
+padding:6px 12px;
+border-radius:15px;
 }
 
 .fix-btn{
-    background:#ff4d4d;
-    border:none;
-    color:white;
-    padding:8px 14px;
-    border-radius:8px;
-    cursor:pointer;
+background:#ff4d4d;
+border:none;
+color:white;
+padding:8px 14px;
+border-radius:8px;
+cursor:pointer;
 }
 
-.error-box{
-    background:#ffe5e5;
-    color:#b30000;
-    padding:14px;
-    border-radius:10px;
-    margin-top:15px;
-    display:none;
-    font-weight:600;
+.badge-monitor{
+background:#fff3cd;
+color:#b8860b;
+padding:6px 12px;
+border-radius:15px;
 }
 
 /* ---------- Pipeline Section ---------- */
 
 .pipeline-box{
-    margin-top:30px;
-    padding:20px;
-    border-radius:10px;
-    background:#f4f7ff;
-    border:1px solid #d9e2ff;
+margin-top:30px;
+padding:20px;
+border-radius:10px;
+background:#f4f7ff;
+border:1px solid #d9e2ff;
 }
 
 .download-links a{
-    display:block;
-    margin-top:6px;
-    color:#1b6bff;
-    font-weight:600;
-    text-decoration:none;
+display:block;
+margin-top:6px;
+color:#1b6bff;
+font-weight:600;
+}
+
+/* ---------- LOADING OVERLAY ---------- */
+
+.loading-overlay{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(255,255,255,0.95);
+display:none;
+justify-content:center;
+align-items:center;
+z-index:9999;
+flex-direction:column;
+}
+
+.spinner{
+width:60px;
+height:60px;
+border:6px solid #e6ecff;
+border-top:6px solid #1b6bff;
+border-radius:50%;
+animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+0%{transform:rotate(0deg);}
+100%{transform:rotate(360deg);}
+}
+
+.progress-bar{
+width:300px;
+height:10px;
+background:#e6ecff;
+border-radius:20px;
+margin-top:20px;
+overflow:hidden;
+}
+
+.progress-fill{
+height:100%;
+width:0%;
+background:linear-gradient(135deg,#1b6bff,#4fa3ff);
+transition:width 0.4s;
+}
+
+.pipeline-steps{
+margin-top:15px;
+color:#6c7a92;
+font-size:14px;
 }
 
 </style>
@@ -227,13 +285,27 @@ tbody tr:nth-child(even){
 
 <h1>📈 ProTechDebt</h1>
 
-<!-- Object Input -->
+<div class="mode-tabs">
+
+<button class="mode-btn active" onclick="showMode('analysis')">
+🔍 Field Analysis
+</button>
+
+<button class="mode-btn" onclick="showMode('pipeline')">
+🚀 Full Pipeline
+</button>
+
+</div>
+
+<!-- ================= ANALYSIS MODE ================= -->
+
+<div id="analysisSection">
+
 <div class="card">
 <label>Object API Name</label>
 <input id="objectInput" placeholder="Account">
 </div>
 
-<!-- Fields -->
 <div class="card">
 <label>Select Fields (CTRL / CMD for multiple)</label>
 <select id="fieldSelect" multiple size="10"></select>
@@ -253,16 +325,39 @@ tbody tr:nth-child(even){
 
 <button class="btn btn-green" onclick="runAnalysis()">🔍 Analyze</button>
 
-<div id="errorBox" class="error-box"></div>
+</div>
+
+<table id="resultsTable" style="display:none;">
+
+<thead>
+<tr>
+<th>Object</th>
+<th>Field</th>
+<th>Population</th>
+<th>Freshness</th>
+<th>Entropy</th>
+<th>Volatility</th>
+<th>Health</th>
+<th>Category</th>
+<th>Recommendation</th>
+<th>Suggested Fix</th>
+<th>Fix</th>
+</tr>
+</thead>
+
+<tbody id="resultsBody"></tbody>
+
+</table>
 
 </div>
 
+<!-- ================= PIPELINE MODE ================= -->
 
-<!-- Pipeline Runner -->
+<div id="pipelineSection" style="display:none;">
 
 <div class="pipeline-box">
 
-<h3>🚀 Run Full Field Health Pipeline</h3>
+<h3> 🚀Execute Field Health Scan </h3>
 
 <div class="toggle-switch">
 <label class="switch">
@@ -291,65 +386,119 @@ Run Full Pipeline
 
 </div>
 
-
-<!-- Results Table -->
-
-<table id="resultsTable" style="display:none;">
-<thead>
-<tr>
-
-<th>Object</th>
-<th>Field</th>
-<th>Population</th>
-<th>Freshness</th>
-<th>Entropy</th>
-<th>Volatility</th>
-<th>Health</th>
-<th>Category</th>
-<th>Recommendation</th>
-<th>Suggested Fix</th>
-<th>Fix</th>
-
-</tr>
-</thead>
-
-<tbody id="resultsBody"></tbody>
-</table>
+</div>
 
 </div>
 
+<!-- LOADING UI -->
+
+<div id="loader" class="loading-overlay">
+
+<div class="spinner"></div>
+
+<h2 style="margin-top:15px;color:#0b2d5c;">Processing...</h2>
+
+<div class="progress-bar">
+<div id="progressFill" class="progress-fill"></div>
+</div>
+
+<div id="pipelineStep" class="pipeline-steps">
+Initializing pipeline...
+</div>
+
+</div>
 
 <script>
+
+/* ---------- Loader Animation ---------- */
+
+function showLoader(){
+
+document.getElementById("loader").style.display="flex";
+
+let progress=0;
+
+const steps=[
+"Connecting to Salesforce...",
+"Fetching metadata...",
+"Extracting records...",
+"Calculating metrics...",
+"Scoring field health...",
+"Generating reports..."
+];
+
+let i=0;
+
+const interval=setInterval(()=>{
+
+progress+=10;
+
+document.getElementById("progressFill").style.width=progress+"%";
+
+if(i<steps.length){
+document.getElementById("pipelineStep").innerText=steps[i];
+i++;
+}
+
+if(progress>=100){
+clearInterval(interval);
+}
+
+},400);
+
+}
+
+function hideLoader(){
+document.getElementById("loader").style.display="none";
+}
+
+/* ---------- Mode Switch ---------- */
+
+function showMode(mode){
+
+const analysis=document.getElementById("analysisSection");
+const pipeline=document.getElementById("pipelineSection");
+
+const buttons=document.querySelectorAll(".mode-btn");
+
+buttons.forEach(btn=>btn.classList.remove("active"));
+
+if(mode==="analysis"){
+
+analysis.style.display="block";
+pipeline.style.display="none";
+buttons[0].classList.add("active");
+
+}else{
+
+analysis.style.display="none";
+pipeline.style.display="block";
+buttons[1].classList.add("active");
+
+}
+
+}
 
 /* ---------- Load Fields ---------- */
 
 function loadFields(){
 
 const obj=document.getElementById("objectInput").value;
-const errorBox=document.getElementById("errorBox");
-
-errorBox.style.display="none";
 
 fetch(`/get-fields?object=${obj}`)
-.then(async r=>{
 
-const data=await r.json();
+.then(r=>r.json())
 
-if(!r.ok){
-throw new Error(data.error);
-}
-
-return data;
-
-})
 .then(data=>{
 
 const sel=document.getElementById("fieldSelect");
+
 sel.innerHTML="";
 
 data.forEach(f=>{
 
 const opt=document.createElement("option");
+
 opt.value=f;
 opt.text=f;
 
@@ -357,20 +506,15 @@ sel.appendChild(opt);
 
 });
 
-})
-.catch(err=>{
-
-errorBox.style.display="block";
-errorBox.innerText=err.message;
-
 });
 
 }
 
-
 /* ---------- Run Analysis ---------- */
 
 function runAnalysis(){
+
+showLoader();
 
 const obj=document.getElementById("objectInput").value;
 
@@ -399,10 +543,14 @@ write_back:writeBack
 
 .then(r=>r.json())
 
-.then(data=>renderTable(data.results));
+.then(data=>{
+
+hideLoader();
+renderTable(data.results);
+
+});
 
 }
-
 
 /* ---------- Render Table ---------- */
 
@@ -414,9 +562,17 @@ tbody.innerHTML="";
 
 rows.forEach(r=>{
 
-const catBadge = r.health_category==="Risky"
-? `<span class="badge-risky">Risky</span>`
-: `<span class="badge-healthy">Healthy</span>`;
+let catBadge="";
+
+if(r.health_category==="Healthy"){
+catBadge=`<span class="badge-healthy">Healthy</span>`;
+}
+else if(r.health_category==="Monitor"){
+catBadge=`<span class="badge-monitor">Monitor</span>`;
+}
+else{
+catBadge=`<span class="badge-risky">Risky</span>`;
+}
 
 const tr=document.createElement("tr");
 
@@ -449,14 +605,13 @@ document.getElementById("resultsTable").style.display="table";
 
 }
 
-
 /* ---------- Run Pipeline ---------- */
 
 async function runPipeline(){
 
-const writeBack=document.getElementById("pipelineWriteBack").checked;
+showLoader();
 
-document.getElementById("pipelineStatus").innerHTML="Running pipeline...";
+const writeBack=document.getElementById("pipelineWriteBack").checked;
 
 const res=await fetch("/run-pipeline",{
 
@@ -473,6 +628,8 @@ write_back:writeBack
 });
 
 const data=await res.json();
+
+hideLoader();
 
 if(data.error){
 
